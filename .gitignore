@@ -19,6 +19,14 @@ test/r*.osm
 # extracted reproducers belong under test/crasher_*.osm and are tracked.
 test/josm_*.osm
 
+# Per-user real-world OHM extracts used for one-off validation
+# (e.g. test_data_flha127.osm). Kept local; too large and too specific
+# for the regression suite.
+test/test_data_*.osm
+
+# Bulk-fix worklists generated from OHM queries — not fixtures
+test/*.csv
+
 # macOS
 .DS_Store
 ._*
