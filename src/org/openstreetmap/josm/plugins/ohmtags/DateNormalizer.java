@@ -1119,6 +1119,19 @@ public final class DateNormalizer {
             "$1..$2"
         );
 
+        // 6e. Double-hyphen between two positive 4-digit years ("1865--1866").
+        //     Almost always a typo for an em-dash range. Without this
+        //     intercept, step 7's HYPHEN_RANGE_YY matches the SECOND hyphen
+        //     as the range separator and consumes the first as a BCE-sign
+        //     on the right side, producing "1865..-1866" → eventual
+        //     "1865/-1866" (an invalid open-start-to-BCE EDTF). Rewrite to
+        //     ".." directly so the standard RANGE branch produces the
+        //     correct "1865/1866". Requires both sides unsigned positive to
+        //     avoid clobbering legitimate same-sign BCE ranges like
+        //     "-1000--0500". Triple+ hyphens aren't matched and continue
+        //     to fall through to unfixable. Issue #43.
+        s = s.replaceAll("^(\\d{4})--(\\d{4})$", "$1..$2");
+
         // 7. Hyphen-as-range-separator between two 4-digit years (e.g.
         //    "1850-1900"). Safe to interpret as a range because no valid
         //    ISO year-month has a 4-digit month. We require both parts to

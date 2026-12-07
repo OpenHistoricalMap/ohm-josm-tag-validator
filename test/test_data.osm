@@ -39692,4 +39692,19 @@
     <tag k='start_date:edtf' v='2013-07-19T12:00Z' />
     <tag k='source' v='https://example.com/edtf-datetime-z' />
   </node>
+  <node id='9101510' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='double-hyphen range typo - issue 43' />
+    <tag k='start_date' v='1865--1866' />
+    <tag k='source' v='https://example.com/dblhyph' />
+  </node>
+  <node id='9101511' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='triple-hyphen unfixable - issue 43 note' />
+    <tag k='start_date' v='1865---1866' />
+    <tag k='source' v='https://example.com/triplehyph' />
+  </node>
+  <node id='9101512' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='legitimate BCE range space-dash-dash - still fixable' />
+    <tag k='start_date' v='-1000 - -0500' />
+    <tag k='source' v='https://example.com/bce-range' />
+  </node>
 </osm>
