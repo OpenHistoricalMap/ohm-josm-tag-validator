@@ -710,6 +710,21 @@ Surfaces as 4228 fixable on `*_date:edtf` keys; 4202 fixable on base `*_date` ke
 
 Surfaces as 4228 fixable on `*_date:edtf` keys (autofix to the slash form, original preserved in `:edtf:raw`); surfaces as 4202 fixable on base `*_date` keys (autofix writes the full triple).
 
+**4202 / 4228 — bracketed open-sided range with 5+ digit year (v0.9.2+):** The edtf-java parser accepts open-sided bracket forms `[..YYYY]` and `[YYYY..]` natively for 4-digit years, but balks at years of 5+ digits. Rewrite to the equivalent EDTF Level 0 open-sided interval using the Y-prefix long-year form so the standard pipeline accepts it:
+
+- `[..-10000]` → `/Y-10000`
+- `[..-NNNNN]` → `/Y-NNNNN`
+- `[-NNNNN..]` → `Y-NNNNN/`
+- `[..NNNNN]` → `/YNNNNN` (5+ digit positive)
+- `[NNNNN..]` → `YNNNNN/`
+
+Surfaces as 4228 fixable on `*_date:edtf` keys (autofix to the long-year form, original preserved in `:edtf:raw`). After the autofix, downstream rule 4211 fires unfixable (derived base is non-plain-ISO Y-prefix long year) — see rule 4211's unfixable variant. Issue #41.
+
+| Input                                | Result                                       |
+|--------------------------------------|----------------------------------------------|
+| **start_date:edtf=[..-10000]**       | start_date:edtf=/Y-10000                     |
+| start_date:edtf:raw=                 | start_date:edtf:raw=[..-10000]               |
+
 | Input                            | Result                            |
 |----------------------------------|-----------------------------------|
 | **start_date=[[1900..1950]]**    | start_date=1900                   |

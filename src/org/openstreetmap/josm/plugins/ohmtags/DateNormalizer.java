@@ -1076,6 +1076,20 @@ public final class DateNormalizer {
             "^\\[(-?\\d{4}-\\d\\d)-(-?\\d{4}-\\d\\d)\\]$",
             "$1/$2");
 
+        // 6b-ter. Bracketed open-sided range with a 5+ digit year, positive
+        //     or negative. edtf-java's Set/List parser handles 4-digit
+        //     years natively ([..1897] → "lower-open to 1897"), but balks
+        //     at 5+ digit years which need the EDTF Level 0 Y-prefix long
+        //     form. Rewrite to the equivalent open-sided interval so the
+        //     standard pipeline accepts it:
+        //       "[..NNNNN]"   → "/YNNNNN"
+        //       "[..-NNNNN]"  → "/Y-NNNNN"
+        //       "[NNNNN..]"   → "YNNNNN/"
+        //       "[-NNNNN..]"  → "Y-NNNNN/"
+        //     Issue #41.
+        s = s.replaceAll("^\\[\\.\\.(-?)(\\d{5,})\\]$", "/Y$1$2");
+        s = s.replaceAll("^\\[(-?)(\\d{5,})\\.\\.\\]$", "Y$1$2/");
+
         // 6c. Double-bracket-enclosed dotdot range: "[[date1..date2]]".
         //     Strip the wrappers (and any whitespace immediately inside them)
         //     so the standard RANGE branch in toEdtf can normalise the inner.

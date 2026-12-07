@@ -381,9 +381,12 @@ E   n/9101151   [ohm] Invalid date - *_date; fixable, please review   start_date
 E   n/9101152   [ohm] Invalid date - *_date; fixable, please review   start_date=by -0799 ? start_date=-0799, start_date:edtf=/-0799, start_date:raw=by -0799
 E   n/9101153   [ohm] Invalid date - *_date; fixable, please review   start_date=after -799 ? start_date=-0799, start_date:edtf=-0799/, start_date:raw=after -799
 E   n/9101200   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   n/9101472   [ohm] Invalid date - *_date:edtf; unfixable, please review   start_date:edtf=[..-10000] is not valid EDTF and cannot be normalized. Manual review needed.
+E   n/9101472   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=[..-10000] is not valid EDTF. Normalize to /Y-10000 and preserve original in start_date:edtf:raw?
 E   n/9101473   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=Y-10000 ? start_date=Y-10000, start_date:edtf=(absent)
 E   n/9101474   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=Y20251 ? start_date=Y20251, start_date:edtf=(absent)
+E   n/9101483   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=[-10000..] is not valid EDTF. Normalize to Y-10000/ and preserve original in start_date:edtf:raw?
+E   n/9101484   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=[..20251] is not valid EDTF. Normalize to /Y20251 and preserve original in start_date:edtf:raw?
+E   n/9101485   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=[20251..] is not valid EDTF. Normalize to Y20251/ and preserve original in start_date:edtf:raw?
 E   r/2660797   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=uncertain cannot be normalized.
 E   r/2691043   [ohm] Invalid date - end_date=present; autofix to no end_date   end_date=present means an ongoing feature. Clear base and :edtf, mark with :raw=present?
 E   r/2692209   [ohm] Invalid date - *_date; fixable, please review   start_date=1700-1800 ? start_date=1700, start_date:edtf=1700/1800, start_date:raw=1700-1800
@@ -1914,12 +1917,16 @@ X   n/9101154   [ohm] Suspicious date - negative *_date:edtf with X digit(s); au
 X   n/9101155   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   start_date: "-06XX"->"-0699" | start_date:edtf: null->"-0699/-0600" | start_date:raw: null->"-06XX"
 X   n/9101156   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   end_date: "-6XX"->"-0600" | end_date:edtf: null->"-0699/-0600" | end_date:raw: null->"-6XX"
 X   n/9101200   [ohm] Boundary geometry - node has non-date/non-source tags; autofix by moving tags to a new node   name: "Boundary corner POI"->null | place: "town"->null | population: "1000"->null
+X   n/9101472   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf: "[..-10000]"->"/Y-10000" | start_date:edtf:raw: null->"[..-10000]"
 X   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1940"
 X   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1900"
 X   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1940"
 X   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1900"
 X   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1950"
 X   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1900"
+X   n/9101483   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf: "[-10000..]"->"Y-10000/" | start_date:edtf:raw: null->"[-10000..]"
+X   n/9101484   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf: "[..20251]"->"/Y20251" | start_date:edtf:raw: null->"[..20251]"
+X   n/9101485   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf: "[20251..]"->"Y20251/" | start_date:edtf:raw: null->"[20251..]"
 X   r/2691043   [ohm] Invalid date - end_date=present; autofix to no end_date   end_date: "present"->null | end_date:raw: null->"present"
 X   r/2692209   [ohm] Invalid date - *_date; fixable, please review   start_date: "1700-1800"->"1700" | start_date:edtf: null->"1700/1800" | start_date:raw: null->"1700-1800"
 X   r/2693810   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date: "1933-00-00"->"1933"

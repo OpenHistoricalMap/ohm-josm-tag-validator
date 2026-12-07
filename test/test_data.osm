@@ -39644,4 +39644,19 @@
     <tag k='end_date:edtf' v='1920/1950' />
     <tag k='source' v='https://example.com/edtf-real-overlap' />
   </node>
+  <node id='9101483' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='bracket 5-digit negative open-end - issue 41' />
+    <tag k='start_date:edtf' v='[-10000..]' />
+    <tag k='source' v='https://example.com/bracket-neg-open-end' />
+  </node>
+  <node id='9101484' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='bracket 5-digit positive open-start - issue 41' />
+    <tag k='start_date:edtf' v='[..20251]' />
+    <tag k='source' v='https://example.com/bracket-pos-open-start' />
+  </node>
+  <node id='9101485' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='bracket 5-digit positive open-end - issue 41' />
+    <tag k='start_date:edtf' v='[20251..]' />
+    <tag k='source' v='https://example.com/bracket-pos-open-end' />
+  </node>
 </osm>
