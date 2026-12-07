@@ -1056,7 +1056,8 @@ No base:
 |------|-------|
 | 4210 | `[ohm] Date mismatch - *_date does not match *_date:edtf; unfixable, please review` _(base is plain ISO, out of bounds)_ |
 | 4210 | `[ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf` _(base is non-ISO; v0.9.1+)_ |
-| 4211 | `[ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf` |
+| 4211 | `[ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf` _(derived base is plain ISO)_ |
+| 4211 | `[ohm] Date mismatch - *_date:edtf & no *_date tag; unfixable, please review` _(derived base is not plain ISO; v0.9.2+)_ |
 | 4260 | `[ohm] Date mismatch - *_date and :edtf are off by 1; unfixable, please review` |
 
 **4210 trigger (unfixable variant):** `*_date` is a plain ISO calendar date (`YYYY`, `YYYY-MM`, or `YYYY-MM-DD`) but falls **outside** the bounds implied by `*_date:edtf`. A `*_date` that sits anywhere **within** the `:edtf` bounds is the expected OHM convention (whether at the exact low/high bound, at a finer precision somewhere inside the range, or at the same precision but in the middle of a range — e.g. `start_date=1905` with `start_date:edtf=190X`). Only out-of-bounds ISO values fire as unfixable.  
@@ -1069,9 +1070,12 @@ No base:
 **4260 trigger (v0.8.2+):** `*_date` and the base implied by `*_date:edtf` are at the SAME precision (both year, both year-month, or both year-month-day) and differ by exactly 1 unit at that precision. Common transcription typo (e.g. `start_date=1989` with `:edtf=1990` — off by 1 year). Mutually exclusive with 4210: when 4260 fires, 4210 does not.  
 **4260 description:** _{key}={value} but {key}:edtf={edtf} implies {key}={expected}, off by 1 {unit}. Manual review needed._
 
-**4211 trigger:** `*_date:edtf` is valid but no `*_date` base tag exists.  
+**4211 trigger (fixable variant):** `*_date:edtf` is valid, no `*_date` base tag exists, AND the derived base is plain ISO (passes `isIsoCalendarDate`).  
 **4211 fix:** Derives and sets `*_date` from `*_date:edtf`. If `*_date:edtf` would equal the derived `*_date` (i.e. it carries no info beyond the base — no range, no qualifier), `*_date:edtf` is also deleted so the base alone holds the value.  
-**4211 description:** _{key}:edtf={edtf} implies {key}={derived}._
+**4211 description (fixable):** _{key}:edtf={edtf} implies {key}={derived}._
+
+**4211 trigger (unfixable variant, v0.9.2+):** `*_date:edtf` is valid, no `*_date` base tag exists, BUT the derived base is NOT plain ISO (e.g. `:edtf=Y-10000` derives `Y-10000`, a Y-prefix long year). Writing a non-plain-ISO value into `*_date` would violate the OHM convention that base carries plain ISO. Fires unfixable; editor decides whether to keep `:edtf` alone or migrate to a different form.  
+**4211 description (unfixable):** _{key}:edtf={edtf} implies {key}={derived}, which is not plain ISO. Manual review needed._
 
 **4210 unfixable example:** (base year is well outside the EDTF range; base is plain ISO so we can't pick a side)
 

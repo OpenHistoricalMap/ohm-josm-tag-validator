@@ -1224,8 +1224,8 @@ W   n/9101155   [ohm] Suspicious date - negative *_date:edtf with X digit(s); au
 W   n/9101156   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   end_date=-6XX: negative year with X digit(s). Bounds are -0699 (earlier) to -0600 (later). Replace with -0699/-0600?
 W   n/9101200   [ohm] Boundary geometry - node has non-date/non-source tags; autofix by moving tags to a new node   Boundary-member node has 3 tag(s) unrelated to date or source (name, place, population). Move all tags to a new node at the same location, leaving only date/source tags here?
 W   n/9101200   [ohm] Boundary geometry - node joined to both boundary and non-boundary ways; autofix by cloning   Node is shared between 1 boundary way and 1 non-boundary way. Boundary geometry should be separate from the other features passing through this point. Clone the node onto the boundary side?
-W   n/9101470   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=Y-10000 implies start_date=Y-10000.
-W   n/9101471   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=Y20251 implies start_date=Y20251.
+W   n/9101470   [ohm] Date mismatch - *_date:edtf & no *_date tag; unfixable, please review   start_date:edtf=Y-10000 implies start_date=Y-10000, which is not plain ISO. Manual review needed.
+W   n/9101471   [ohm] Date mismatch - *_date:edtf & no *_date tag; unfixable, please review   start_date:edtf=Y20251 implies start_date=Y20251, which is not plain ISO. Manual review needed.
 W   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=1920/1940 implies end_date=1940.
 W   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=1900/1920 implies start_date=1900.
 W   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=[1920..1940] implies end_date=1940.
@@ -1914,8 +1914,6 @@ X   n/9101154   [ohm] Suspicious date - negative *_date:edtf with X digit(s); au
 X   n/9101155   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   start_date: "-06XX"->"-0699" | start_date:edtf: null->"-0699/-0600" | start_date:raw: null->"-06XX"
 X   n/9101156   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   end_date: "-6XX"->"-0600" | end_date:edtf: null->"-0699/-0600" | end_date:raw: null->"-6XX"
 X   n/9101200   [ohm] Boundary geometry - node has non-date/non-source tags; autofix by moving tags to a new node   name: "Boundary corner POI"->null | place: "town"->null | population: "1000"->null
-X   n/9101470   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"Y-10000" | start_date:edtf: "Y-10000"->null
-X   n/9101471   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"Y20251" | start_date:edtf: "Y20251"->null
 X   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1940"
 X   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1900"
 X   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1940"

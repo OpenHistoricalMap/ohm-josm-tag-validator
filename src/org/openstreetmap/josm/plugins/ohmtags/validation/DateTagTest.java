@@ -2199,23 +2199,36 @@ public class DateTagTest extends Test {
             // original human input to preserve). When :edtf equals the
             // derived base (e.g. :edtf="1850" → base="1850"), :edtf would
             // be redundant after the move, so delete it in the same fix.
+            // When the derived base is NOT plain ISO (e.g. :edtf=Y-10000 →
+            // derived=Y-10000), don't offer the autofix — writing a
+            // non-plain-ISO value into *_date violates the OHM convention
+            // that base carries plain ISO. Editor must decide. (Issue #42.)
             if (expectedBase != null) {
-                Command fix;
-                if (edtf.equals(expectedBase)) {
-                    List<Command> cmds = new ArrayList<>();
-                    cmds.add(new ChangePropertyCommand(Arrays.asList(p), baseKey, expectedBase));
-                    cmds.add(new ChangePropertyCommand(Arrays.asList(p), baseKey + ":edtf", null));
-                    fix = new SequenceCommand(tr("Move {0}:edtf to {0}", baseKey), cmds);
+                if (DateNormalizer.isIsoCalendarDate(expectedBase)) {
+                    Command fix;
+                    if (edtf.equals(expectedBase)) {
+                        List<Command> cmds = new ArrayList<>();
+                        cmds.add(new ChangePropertyCommand(Arrays.asList(p), baseKey, expectedBase));
+                        cmds.add(new ChangePropertyCommand(Arrays.asList(p), baseKey + ":edtf", null));
+                        fix = new SequenceCommand(tr("Move {0}:edtf to {0}", baseKey), cmds);
+                    } else {
+                        fix = new ChangePropertyCommand(Arrays.asList(p), baseKey, expectedBase);
+                    }
+                    errors.add(TestError.builder(this, Severity.WARNING, CODE_EDTF_MISSING_BASE)
+                        .message(tr("[ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf"),
+                                 marktr("{0}:edtf={1} implies {0}={2}."),
+                                    baseKey, edtf, expectedBase)
+                        .primitives(p)
+                        .fix(() -> fix)
+                        .build());
                 } else {
-                    fix = new ChangePropertyCommand(Arrays.asList(p), baseKey, expectedBase);
+                    errors.add(TestError.builder(this, Severity.WARNING, CODE_EDTF_MISSING_BASE)
+                        .message(tr("[ohm] Date mismatch - *_date:edtf & no *_date tag; unfixable, please review"),
+                                 marktr("{0}:edtf={1} implies {0}={2}, which is not plain ISO. Manual review needed."),
+                                    baseKey, edtf, expectedBase)
+                        .primitives(p)
+                        .build());
                 }
-                errors.add(TestError.builder(this, Severity.WARNING, CODE_EDTF_MISSING_BASE)
-                    .message(tr("[ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf"),
-                             marktr("{0}:edtf={1} implies {0}={2}."),
-                                baseKey, edtf, expectedBase)
-                    .primitives(p)
-                    .fix(() -> fix)
-                    .build());
             }
             return;
         }
@@ -2241,7 +2254,8 @@ public class DateTagTest extends Test {
         // redundancy-suppression philosophy (rule 4211). Otherwise leave
         // :edtf intact — it carries information the new base cannot.
         // Fires before off-by-1 because off-by-1 is an ISO-vs-ISO check.
-        if (expectedBase != null && !DateNormalizer.isIsoCalendarDate(base)) {
+        if (expectedBase != null && !DateNormalizer.isIsoCalendarDate(base)
+                && DateNormalizer.isIsoCalendarDate(expectedBase)) {
             boolean clearEdtf = expectedBase.equals(edtf);
             Command fix;
             if (clearEdtf) {
