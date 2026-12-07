@@ -1849,6 +1849,14 @@ public class DateTagTest extends Test {
             // available) — nothing to do.
             if (isValid && !canonicalAvailable) continue;
 
+            // Issue #38: datetime values (YYYY-MM-DDThh:mm[:ss][Z]) are
+            // valid EDTF as-is. The normalizer's unconditional
+            // datetime-suffix strip (applied for base-key normalization
+            // where plain ISO is required) produces a "different canonical"
+            // for :edtf — but on :edtf, the datetime IS the canonical
+            // form. Don't move it to :raw. Skip the warning.
+            if (isValid && DateNormalizer.isEdtfDatetime(value)) continue;
+
             String rawSibling = key + ":raw";
 
             if (canonicalAvailable) {

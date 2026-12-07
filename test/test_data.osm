@@ -39677,4 +39677,19 @@
     <tag k='end_date' v='1850' />
     <tag k='source' v='https://example.com/bce-mixed' />
   </node>
+  <node id='9101500' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='datetime on edtf - issue 38 silent' />
+    <tag k='start_date:edtf' v='1974-12-23T12:00' />
+    <tag k='source' v='https://example.com/edtf-datetime-min' />
+  </node>
+  <node id='9101501' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='datetime with seconds on edtf - issue 38 silent' />
+    <tag k='start_date:edtf' v='2002-09-20T10:00:00' />
+    <tag k='source' v='https://example.com/edtf-datetime-sec' />
+  </node>
+  <node id='9101502' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='datetime with Z suffix on edtf - issue 38 silent' />
+    <tag k='start_date:edtf' v='2013-07-19T12:00Z' />
+    <tag k='source' v='https://example.com/edtf-datetime-z' />
+  </node>
 </osm>

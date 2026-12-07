@@ -1237,6 +1237,9 @@ W   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by de
 W   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=1900/1930 implies start_date=1900.
 W   n/9101482   [ohm] Suspicious date - start_date:edtf and end_date:edtf overlap; unfixable, please review   start_date:edtf=1900/1930 (1900?1930) and end_date:edtf=1920/1950 (1920?1950) overlap on 1920?1930. The starting period should be entirely before the ending period; review and tighten whichever bound is wrong.
 W   n/9101491   [ohm] Suspicious date - start_date > end_date; autofix by swapping these   start_date=-0500, end_date=-1000. Swap?
+W   n/9101500   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=1974-12-23T12:00 implies start_date=1974-12-23.
+W   n/9101501   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=2002-09-20T10:00:00 implies start_date=2002-09-20.
+W   n/9101502   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=2013-07-19T12:00Z implies start_date=2013-07-19.
 W   r/2692209   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2693810   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2693811   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
@@ -1929,6 +1932,9 @@ X   n/9101483   [ohm] Invalid date - *_date:edtf; fixable, please review   start
 X   n/9101484   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf: "[..20251]"->"/Y20251" | start_date:edtf:raw: null->"[..20251]"
 X   n/9101485   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf: "[20251..]"->"Y20251/" | start_date:edtf:raw: null->"[20251..]"
 X   n/9101491   [ohm] Suspicious date - start_date > end_date; autofix by swapping these   end_date: "-1000"->"-0500" | start_date: "-0500"->"-1000"
+X   n/9101500   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1974-12-23"
+X   n/9101501   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"2002-09-20"
+X   n/9101502   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"2013-07-19"
 X   r/2691043   [ohm] Invalid date - end_date=present; autofix to no end_date   end_date: "present"->null | end_date:raw: null->"present"
 X   r/2692209   [ohm] Invalid date - *_date; fixable, please review   start_date: "1700-1800"->"1700" | start_date:edtf: null->"1700/1800" | start_date:raw: null->"1700-1800"
 X   r/2693810   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date: "1933-00-00"->"1933"

@@ -1092,6 +1092,8 @@ No base:
 **4211 trigger (unfixable variant, v0.9.2+):** `*_date:edtf` is valid, no `*_date` base tag exists, BUT the derived base is NOT plain ISO (e.g. `:edtf=Y-10000` derives `Y-10000`, a Y-prefix long year). Writing a non-plain-ISO value into `*_date` would violate the OHM convention that base carries plain ISO. Fires unfixable; editor decides whether to keep `:edtf` alone or migrate to a different form.  
 **4211 description (unfixable):** _{key}:edtf={edtf} implies {key}={derived}, which is not plain ISO. Manual review needed._
 
+**Datetime on `:edtf` (v0.9.2+, issue #38):** Values with ISO datetime shape `YYYY-MM-DDThh:mm[:ss][Z]` on an `:edtf` sibling are valid EDTF as-is and are no longer canonicalized to date-only form (which previously moved the datetime to `:raw`). The datetime stays intact on `:edtf`; rule 4211 may still fire to derive the plain-ISO base (date-only) if `*_date` is absent. The `:raw` sibling is NOT written.
+
 **4210 unfixable example:** (base year is well outside the EDTF range; base is plain ISO so we can't pick a side)
 
 | Input                            | Result                                                                                |

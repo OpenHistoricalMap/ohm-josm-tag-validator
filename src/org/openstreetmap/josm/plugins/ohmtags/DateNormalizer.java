@@ -1790,6 +1790,24 @@ public final class DateNormalizer {
         return value != null && ISO_CALENDAR.matcher(value).matches();
     }
 
+    /** Full-datetime shape: {@code YYYY-MM-DDThh:mm[:ss][Z]}. */
+    private static final Pattern ISO_DATETIME_FULL =
+        Pattern.compile("^-?\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(?::\\d{2})?Z?$");
+
+    /**
+     * Returns true if the value is a well-formed ISO datetime of the shape
+     * {@code YYYY-MM-DDThh:mm[:ss][Z]}. Useful for callers that want to
+     * know whether the normalizer's unconditional datetime-suffix strip
+     * (applied in preprocess step 2) would be the ONLY canonicalization.
+     *
+     * <p>Used by validator callers that preserve datetimes on
+     * {@code :edtf} siblings instead of moving them to {@code :raw}
+     * (issue #38).
+     */
+    public static boolean isEdtfDatetime(String value) {
+        return value != null && ISO_DATETIME_FULL.matcher(value).matches();
+    }
+
     /**
      * If the input is a Julian-calendar or Julian-day-number marker,
      * convert to a Gregorian ISO calendar date. Returns empty otherwise.
