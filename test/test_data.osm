@@ -39601,4 +39601,29 @@
     <tag k='start_date' v='1920' />
     <tag k='source' v='https://example.org/building-e' />
   </way>
+  <node id='9101470' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Negative 5-digit Y-prefix long year on :edtf (Y-10000)' />
+    <tag k='start_date:edtf' v='Y-10000' />
+    <tag k='source' v='https://example.com/y-neg-long-edtf' />
+  </node>
+  <node id='9101471' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Positive 5-digit Y-prefix long year on :edtf (Y20251)' />
+    <tag k='start_date:edtf' v='Y20251' />
+    <tag k='source' v='https://example.com/y-pos-long-edtf' />
+  </node>
+  <node id='9101472' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Bracket open-start negative long year [..-10000] (issue #41)' />
+    <tag k='start_date:edtf' v='[..-10000]' />
+    <tag k='source' v='https://example.com/bracket-neg-long' />
+  </node>
+  <node id='9101473' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Y-prefix long year on base, negative (Y-10000)' />
+    <tag k='start_date' v='Y-10000' />
+    <tag k='source' v='https://example.com/y-neg-long-base' />
+  </node>
+  <node id='9101474' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Y-prefix long year on base, positive (Y20251)' />
+    <tag k='start_date' v='Y20251' />
+    <tag k='source' v='https://example.com/y-pos-long-base' />
+  </node>
 </osm>
