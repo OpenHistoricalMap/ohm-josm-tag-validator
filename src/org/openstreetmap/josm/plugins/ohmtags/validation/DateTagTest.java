@@ -1672,11 +1672,15 @@ public class DateTagTest extends Test {
      *       could represent is greater than the highest year that
      *       {@code end_date:edtf} could represent. The entity ended before it
      *       started — a clear logical violation. Fires rule 4257.</li>
-     *   <li><b>Overlapping ranges:</b> the two intervals share at least one
-     *       year. The entity's starting period and ending period claim
-     *       overlapping dates, which is logically inconsistent — the
-     *       starting period is supposed to be entirely before the ending
-     *       period. Fires rule 4258.</li>
+     *   <li><b>Overlapping ranges:</b> the two intervals share more than a
+     *       single-year boundary. The entity's starting period and ending
+     *       period claim genuinely overlapping dates, which is logically
+     *       inconsistent — the starting period is supposed to be entirely
+     *       before the ending period. Fires rule 4258.
+     *       <p>Touching at a single year (e.g. {@code start_date:edtf=x/y}
+     *       and {@code end_date:edtf=y/z}) is allowed and silent: the
+     *       transition year is a legitimate shared boundary. Matches the
+     *       iD editor policy (OpenHistoricalMap/iD#228).</p></li>
      * </ul>
      *
      * <p>Open-ended intervals are skipped to avoid false positives (open
@@ -1719,7 +1723,8 @@ public class DateTagTest extends Test {
 
         int overlapLo = Math.max(startLower, endLower);
         int overlapHi = Math.min(startUpper, endUpper);
-        if (overlapLo <= overlapHi) {
+        // Strict < so a single-year boundary touch is allowed (issue #37).
+        if (overlapLo < overlapHi) {
             errors.add(TestError.builder(this, Severity.WARNING, CODE_EDTF_RANGES_OVERLAP)
                 .message(tr("[ohm] Suspicious date - start_date:edtf and end_date:edtf overlap; unfixable, please review"),
                          marktr("start_date:edtf={0} ({1}–{2}) and end_date:edtf={3} "

@@ -1026,7 +1026,7 @@ No base:
 
 **4257 trigger:** the lowest possible year of `start_date:edtf` is greater than the highest possible year of `end_date:edtf` — i.e., the entity ended before it could have started. Open-ended intervals are skipped to avoid false positives.
 
-**4258 trigger:** the two ranges share at least one year (max of lower bounds ≤ min of upper bounds). The starting period should be entirely before the ending period; an overlap is logically inconsistent. Open-ended intervals are skipped.
+**4258 trigger:** the two ranges share more than a single-year boundary (max of lower bounds **<** min of upper bounds — strict). The starting period should be entirely before the ending period; a genuine overlap is logically inconsistent. **Touching at a single year is silent** (e.g. `start_date:edtf=x/y` with `end_date:edtf=y/z` — the shared year `y` is a legitimate boundary). Matches the iD editor policy (v0.9.2+, issue #37). Open-ended intervals are skipped.
 
 **Fix (both):** None. Manual review needed; the validator can't tell which side is wrong.
 

@@ -1226,6 +1226,13 @@ W   n/9101200   [ohm] Boundary geometry - node has non-date/non-source tags; aut
 W   n/9101200   [ohm] Boundary geometry - node joined to both boundary and non-boundary ways; autofix by cloning   Node is shared between 1 boundary way and 1 non-boundary way. Boundary geometry should be separate from the other features passing through this point. Clone the node onto the boundary side?
 W   n/9101470   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=Y-10000 implies start_date=Y-10000.
 W   n/9101471   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=Y20251 implies start_date=Y20251.
+W   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=1920/1940 implies end_date=1940.
+W   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=1900/1920 implies start_date=1900.
+W   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=[1920..1940] implies end_date=1940.
+W   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=[1900..1920] implies start_date=1900.
+W   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=1920/1950 implies end_date=1950.
+W   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=1900/1930 implies start_date=1900.
+W   n/9101482   [ohm] Suspicious date - start_date:edtf and end_date:edtf overlap; unfixable, please review   start_date:edtf=1900/1930 (1900?1930) and end_date:edtf=1920/1950 (1920?1950) overlap on 1920?1930. The starting period should be entirely before the ending period; review and tighten whichever bound is wrong.
 W   r/2692209   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2693810   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2693811   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
@@ -1909,6 +1916,12 @@ X   n/9101156   [ohm] Suspicious date - negative *_date:edtf with X digit(s); au
 X   n/9101200   [ohm] Boundary geometry - node has non-date/non-source tags; autofix by moving tags to a new node   name: "Boundary corner POI"->null | place: "town"->null | population: "1000"->null
 X   n/9101470   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"Y-10000" | start_date:edtf: "Y-10000"->null
 X   n/9101471   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"Y20251" | start_date:edtf: "Y20251"->null
+X   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1940"
+X   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1900"
+X   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1940"
+X   n/9101481   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1900"
+X   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date: null->"1950"
+X   n/9101482   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date: null->"1900"
 X   r/2691043   [ohm] Invalid date - end_date=present; autofix to no end_date   end_date: "present"->null | end_date:raw: null->"present"
 X   r/2692209   [ohm] Invalid date - *_date; fixable, please review   start_date: "1700-1800"->"1700" | start_date:edtf: null->"1700/1800" | start_date:raw: null->"1700-1800"
 X   r/2693810   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date: "1933-00-00"->"1933"

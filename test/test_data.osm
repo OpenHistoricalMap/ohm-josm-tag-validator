@@ -39626,4 +39626,22 @@
     <tag k='start_date' v='Y20251' />
     <tag k='source' v='https://example.com/y-pos-long-base' />
   </node>
+  <node id='9101480' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='edtf boundary touch at single year - issue 37 silent' />
+    <tag k='start_date:edtf' v='1900/1920' />
+    <tag k='end_date:edtf' v='1920/1940' />
+    <tag k='source' v='https://example.com/edtf-touch' />
+  </node>
+  <node id='9101481' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='edtf bracket boundary touch at single year - issue 37 silent' />
+    <tag k='start_date:edtf' v='[1900..1920]' />
+    <tag k='end_date:edtf' v='[1920..1940]' />
+    <tag k='source' v='https://example.com/edtf-bracket-touch' />
+  </node>
+  <node id='9101482' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='edtf real overlap control - rule 4258 still fires' />
+    <tag k='start_date:edtf' v='1900/1930' />
+    <tag k='end_date:edtf' v='1920/1950' />
+    <tag k='source' v='https://example.com/edtf-real-overlap' />
+  </node>
 </osm>
