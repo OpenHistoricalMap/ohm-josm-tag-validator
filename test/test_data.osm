@@ -39659,4 +39659,22 @@
     <tag k='start_date:edtf' v='[20251..]' />
     <tag k='source' v='https://example.com/bracket-pos-open-end' />
   </node>
+  <node id='9101490' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='BCE valid ordering start before end - issue 35 silent' />
+    <tag k='start_date' v='-1000' />
+    <tag k='end_date' v='-0500' />
+    <tag k='source' v='https://example.com/bce-valid' />
+  </node>
+  <node id='9101491' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='BCE truly reversed start after end - swap still fires' />
+    <tag k='start_date' v='-0500' />
+    <tag k='end_date' v='-1000' />
+    <tag k='source' v='https://example.com/bce-swap' />
+  </node>
+  <node id='9101492' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Mixed BCE start CE end - silent' />
+    <tag k='start_date' v='-0500' />
+    <tag k='end_date' v='1850' />
+    <tag k='source' v='https://example.com/bce-mixed' />
+  </node>
 </osm>

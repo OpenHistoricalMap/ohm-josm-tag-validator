@@ -1065,13 +1065,13 @@ public class DateTagTest extends Test {
     /**
      * Flag primitives where {@code start_date > end_date}, offering to swap.
      *
-     * <p>Only fires when both tags are valid ISO calendar dates. Missing
-     * or non-ISO values are skipped because we can't reliably compare.
-     *
-     * <p>Lexicographic string comparison of ISO dates is correct for all
-     * year lengths including BCE: {@code -0599} lexicographically precedes
-     * {@code 1850} (the {@code -} character sorts before digits), which
-     * matches semantic ordering.
+     * <p>Only fires when both tags pass the ISO shape check. Comparison
+     * uses parsed epoch-day where possible so BCE orderings are correct
+     * (e.g. {@code -1000} precedes {@code -0500} semantically even though
+     * it sorts AFTER lexicographically). When a value is ISO-shaped but
+     * semantically invalid (month/day out of range), falls back to
+     * lexicographic compare so the rule still composes with downstream
+     * trim-to-valid rules — see #39 closure.
      */
     private void checkStartAfterEnd(OsmPrimitive p) {
         String start = p.get("start_date");
@@ -1080,7 +1080,7 @@ public class DateTagTest extends Test {
         if (!DateNormalizer.isIsoCalendarDate(start)) return;
         if (!DateNormalizer.isIsoCalendarDate(end)) return;
 
-        if (start.compareTo(end) <= 0) return; // OK
+        if (compareIsoSemantic(start, end) <= 0) return; // OK
 
         // Build swap fix as a sequence of two ChangePropertyCommands.
         List<Command> cmds = new ArrayList<>();
@@ -1094,6 +1094,42 @@ public class DateTagTest extends Test {
             .primitives(p)
             .fix(() -> fix)
             .build());
+    }
+
+    /** Captures signed year, optional month, optional day of a plain ISO date. */
+    private static final Pattern STRICT_ISO_PARTS =
+        Pattern.compile("^(-?\\d{4})(?:-(\\d{2})(?:-(\\d{2}))?)?$");
+
+    /**
+     * Compare two ISO-shaped calendar dates semantically. Returns the sign
+     * of {@code a - b}. Uses {@link LocalDate#toEpochDay} after component
+     * parsing so BCE years order correctly ({@code -1000 < -0500}).
+     *
+     * <p>Falls back to lexicographic compare when either value fails
+     * strict parsing (month/day out of range). This preserves the
+     * step-wise behavior needed for invalid-month compositions — see
+     * #39 closure.
+     */
+    private static int compareIsoSemantic(String a, String b) {
+        long ad = isoToEpochDay(a);
+        long bd = isoToEpochDay(b);
+        if (ad != Long.MIN_VALUE && bd != Long.MIN_VALUE) {
+            return Long.compare(ad, bd);
+        }
+        return a.compareTo(b);
+    }
+
+    private static long isoToEpochDay(String iso) {
+        Matcher m = STRICT_ISO_PARTS.matcher(iso);
+        if (!m.matches()) return Long.MIN_VALUE;
+        try {
+            int year = Integer.parseInt(m.group(1));
+            int month = m.group(2) != null ? Integer.parseInt(m.group(2)) : 1;
+            int day = m.group(3) != null ? Integer.parseInt(m.group(3)) : 1;
+            return LocalDate.of(year, month, day).toEpochDay();
+        } catch (RuntimeException e) {
+            return Long.MIN_VALUE;
+        }
     }
 
     /**
