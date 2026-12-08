@@ -1,3 +1,101 @@
+# v0.9.2 — Seven targeted fixes + fix-verification harness + asymmetric long-year support
+
+> _Co-created with [Claude Code](https://claude.ai/code) (Claude Opus 4.7, 1M context) — see trailer._
+
+Patch bump. Seven fixes across the validator and normalizer, driven by (1) the open-issue backlog review, (2) a new fix-verification regression harness, (3) an audit of 32K real-world raw/edtf pairs from the OHM Qlever snapshot, and (4) a smoke-test discovery that led to resolving the base-side Y-prefix cosmetic AND establishing an OHM convention for negative long years on `*_date`.
+
+## Rule 4258 — `:edtf` boundary touch at a single year is silent (#37)
+
+The cross-key `:edtf` overlap check previously fired whenever two ranges shared any year, including a single-year boundary touch. `start_date:edtf=x/y` with `end_date:edtf=y/z` legitimately shares the transition year `y` — fire eliminated. Matches [iD's policy (OpenHistoricalMap/iD#228)](https://github.com/OpenHistoricalMap/iD/pull/228) and [OpenHistoricalMap/issues#1422](https://github.com/OpenHistoricalMap/issues/issues/1422).
+
+Genuine overlaps (`1900/1930` with `1920/1950`, sharing 1920–1930) still fire.
+
+## Rule 4211 — autofix guard for non-plain-ISO derived base (#42)
+
+Rule 4211 (derive `*_date` from `*_date:edtf`) previously happily wrote values like `start_date=Y-10000` into the base when `:edtf` carried an EDTF Level 0 long year — violating the OHM convention that `*_date` carries plain ISO. The guard now checks that the derived bound is plain ISO before offering the autofix. If not, the rule still fires (so the editor sees the state) but as an unfixable with an honest explanation: `start_date:edtf=Y-10000 is a long year (|year| > 9999). start_date accepts only 4-digit plain ISO years, so no base can be auto-derived.`
+
+See [#45](https://github.com/OpenHistoricalMap/ohm-josm-tag-validator/issues/45) for the open OHM-convention question about how `*_date` should ultimately handle years outside the 4-digit range.
+
+## Normalizer — bracketed open-sided ranges with 5+ digit years (#41)
+
+The edtf-java parser natively accepts `[..YYYY]` and `[YYYY..]` for 4-digit years but balks at 5+ digit forms (EDTF requires the Y-prefix long-year notation outside -9999..9999). The normalizer now rewrites bracketed open-sided ranges with 5+ digit years into their Y-prefix slash equivalents:
+
+- `[..-10000]` → `/Y-10000`
+- `[-10000..]` → `Y-10000/`
+- `[..20251]` → `/Y20251`
+- `[20251..]` → `Y20251/`
+
+Surfaces as rule 4228 fixable; autofix preserves the original in `:edtf:raw`. After the autofix, rule 4211 (per the guard above) may still fire unfixable because the derived bound is a long year.
+
+## Rule 4215 — BCE numeric comparison in `checkStartAfterEnd` (#35)
+
+The `start > end` check used lexicographic string comparison. For two negative years like `start_date=-1000, end_date=-0500` this returned "start > end" because `'1' > '0'` at string position 1 — flagging a valid interval as reversed. The Javadoc previously claimed lex compare was correct for BCE; it isn't.
+
+Now parses both values to `LocalDate.toEpochDay()` and compares numerically. Shape-OK-but-invalid values (like `2010-99-99`) fall back to lex compare so the step-wise composition with the invalid-month rule still works (see [#39 closure](https://github.com/OpenHistoricalMap/ohm-josm-tag-validator/issues/39) for the rationale).
+
+## Rule 4228 — accept datetime on `:edtf`, stop moving to `:raw` (#38)
+
+Values like `start_date:edtf=1974-12-23T12:00` are valid EDTF Level 0 datetimes. The previous behavior stripped the time and moved the original to `:edtf:raw`, which is wrong — the datetime IS the canonical form for an `:edtf` datetime value. The normalizer's unconditional datetime-suffix strip is retained for base-key normalization (where plain ISO is required), but `:edtf` siblings with datetime shape `YYYY-MM-DDThh:mm[:ss][Z]` are now left intact.
+
+Rule 4211 continues to fire if `*_date` is absent — but derives just the date portion (`1974-12-23`) onto base, leaving `:edtf` untouched and NOT writing `:raw`.
+
+Over 700 affected OHM nodes exist per [a SPARQL query](https://qlever.dev/ohm-planet/aFXBxQ) referenced in the issue; this release prevents future occurrences.
+
+## `*_date` accepts negative 5+ digit years — asymmetric long-year policy (#45)
+
+OHM convention (settled during v0.9.2 smoke testing): `*_date` / `end_date` may carry bare signed negative 5+ digit years for paleolithic and astronomical BCE features — `start_date=-10000`, `start_date=-123456-05-20` are now valid plain-ISO values on base. **Positive** 5+ digit years remain disallowed on base, because years far enough in the future to need 5+ digits violate the "no more than X years into the future" rule by many orders of magnitude and are almost always typos. The asymmetry is intentional.
+
+Four coordinated changes implement this:
+
+- `DateNormalizer.isIsoCalendarDate` regex widens to `^(-\d{5,}|-?\d{4})(?:-\d{2}(?:-\d{2})?)?$`.
+- `DateNormalizer.formatDateBound`'s new `EdtfYear` branch strips the `Y` prefix when deriving a base from an EDTF long year, so `:edtf=Y-10000` now derives the bare `-10000` (positive long years still fall through to the Y-prefix form, which stays unacceptable on base).
+- Rule 4246 (`CODE_FIVE_PLUS_DIGIT_NUMBER`) exempts values that pass the widened `isIsoCalendarDate`.
+- The base-side readable-EDTF rule (sub-case 2a in `checkPath2`) flips from a misleading "fixable" title with a no-op fix to an honest unfixable when the derived base is a positive long year.
+
+Downstream effects:
+
+- `start_date:edtf=Y-10000` with no base now autofixes to `start_date=-10000`, keeping `:edtf=Y-10000` intact.
+- `start_date=Y-10000` with no `:edtf` now autofixes to `start_date=-10000, start_date:edtf=Y-10000` — proper migration of the Y-prefix form from base to `:edtf`.
+- `start_date=Y20251` (positive long year on base) fires honestly as unfixable: *"start_date=Y20251 is a long year (|year| > 9999). start_date accepts only 4-digit plain ISO years; move to start_date:edtf or correct."*
+- `start_date:edtf=Y20251` with no base still fires unfixable per the asymmetric policy.
+
+Closes #45.
+
+## Normalizer — `YYYY--YYYY` is a range, not a BCE misread (#43)
+
+The hyphen-range preprocess (`HYPHEN_RANGE_YY`) accepted a leading minus on the second year so legitimate same-sign BCE ranges like `-1000--0500` matched. But a user-typed `1865--1866` (likely an em-dash range) also matched: group-1 captured `1865`, group-2 captured `-1866`, producing a corrupt `:edtf=1865/-1866` (open-start-to-BCE EDTF, which is both syntactically invalid and semantically absurd). 67 real-world OHM nodes have this corruption in their `:edtf`.
+
+The fix adds an earlier preprocess step that intercepts unsigned `\d{4}--\d{4}` and rewrites to `..` directly, producing the correct `1865/1866` range. Triple-hyphen `1865---1866` is deliberately left unmatched and continues to surface as unfixable per the OHM convention that multi-hyphen beyond a double isn't autofixed. Legitimate BCE ranges (`-1000--0500`, `-1000 - -0500`) are unaffected.
+
+## Fix-verification harness (test infrastructure)
+
+`test/RunTests.java` now executes every finding's autofix command against a snapshot of the affected primitives, diffs the before/after tag state, and emits an `X` line per fixed primitive in `expected.txt`. The regression suite baseline now captures **876+ fix-verification lines** across all autofix branches — a change in autofix behavior (or a broken autofix) produces a reviewable diff on `ant test`, which previously could only catch finding regressions.
+
+This harness surfaced the swap-autofix pattern discussed in [#39](https://github.com/OpenHistoricalMap/ohm-josm-tag-validator/issues/39) (closed as not-a-bug: composes correctly with downstream rules) and helped verify every fix in this release.
+
+## Files touched
+
+- `src/.../validation/DateTagTest.java` — rule 4211 guard (Case 1 + Case 3a); 4215 numeric comparison helpers; 4228 datetime short-circuit in `checkAllEdtfKeys`; 4258 strict-overlap condition
+- `src/.../DateNormalizer.java` — bracketed open-sided long-year rewrites (step 6b-ter); double-hyphen rewrite (step 6e); new `isEdtfDatetime` public helper
+- `docs/MESSAGES.md` — split rule 4211 into fixable/unfixable variants; documented 4258 boundary-touch policy; documented new normalizer paths
+- `test/RunTests.java` — fix-verification harness
+- `test/test_data.osm` — 17 new crafted fixtures (9101470–9101512, 9101500–9101502) covering every new/changed behavior
+- `test/expected.txt` — regenerated baseline
+
+## Closed as not-a-bug
+
+- [#39](https://github.com/OpenHistoricalMap/ohm-josm-tag-validator/issues/39) — "Swap autofix emits broken result when one side is an unparseable date." Existing rule composition already resolves this in 3 clicks via JOSM's native "Fix" button. Documented reasoning in the closure comment.
+
+## Tracked for follow-up
+
+- [#40](https://github.com/OpenHistoricalMap/ohm-josm-tag-validator/issues/40) — one-pass audit of the 876 fix-verification baselines
+- [#44](https://github.com/OpenHistoricalMap/ohm-josm-tag-validator/issues/44) — judgment-call conversions from the Qlever CSV audit ("during YYYY", "as of YYYY", `CDD~`, outliers)
+- (nothing deferred that was in v0.9.2 scope; the base-side Y-prefix cosmetic previously tracked in #45 resolved along with the asymmetric long-year policy, above)
+
+---
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
 # v0.9.1 — Rule 4210 fixable variant + rule 4335 year-touching counts as overlap
 
 Patch bump. Two targeted behavior changes driven by real-world OHM data review against v0.9.0.
