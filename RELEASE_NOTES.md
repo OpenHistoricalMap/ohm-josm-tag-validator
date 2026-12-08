@@ -1,3 +1,14 @@
+# v0.9.3 — False-positive suppression pass + release-notes restructure
+
+See [`docs/releases/v0.9.3.md`](docs/releases/v0.9.3.md) for the full body.
+
+- #32 — missing-wikidata is WARNING (was ERROR); exempts chronology-parent members
+- #33 — `role=label` on `place=town`/etc. is silent (populated-place labels are legitimate)
+- #34 — rule 4213 retired (Dec 31 end_date false-positive rate too high)
+- #46 (partial) — `release.sh` prefers `docs/releases/${VERSION}.md`; historical releases keep inline sections
+- #25 — closed as already-resolved (rule 4310 was retired in v0.5)
+
+
 # v0.9.2 — Seven targeted fixes + fix-verification harness + asymmetric long-year support
 
 > _Co-created with [Claude Code](https://claude.ai/code) (Claude Opus 4.7, 1M context) — see trailer._
