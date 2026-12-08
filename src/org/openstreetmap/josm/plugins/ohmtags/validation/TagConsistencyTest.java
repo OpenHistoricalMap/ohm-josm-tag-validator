@@ -491,8 +491,16 @@ public class TagConsistencyTest extends Test {
         // not fire the rule. If wikipedia=* is present, an autofix is
         // offered that performs a runtime Wikidata API lookup to derive
         // the QID (lazy — runs only when the user clicks Fix).
-        if (getNonEmpty(p, "wikidata") == null && hasNotabilitySignal(p)) {
-            TestError.Builder builder = TestError.builder(this, Severity.ERROR, CODE_MISSING_WIKIDATA)
+        //
+        // Severity is WARNING (not ERROR) as of v0.9.3 (issue #32):
+        // missing wikidata is an aspirational improvement, not a defect.
+        // Also exempt members of a type=chronology relation that carries
+        // its own wikidata — the chronology aggregator inherits identity
+        // from the member entities it bundles, so flagging each member
+        // adds noise.
+        if (getNonEmpty(p, "wikidata") == null && hasNotabilitySignal(p)
+                && !hasChronologyParentWithWikidata(p)) {
+            TestError.Builder builder = TestError.builder(this, Severity.WARNING, CODE_MISSING_WIKIDATA)
                 .message(tr("[ohm] Missing tag - wikidata; unfixable, please review"),
                          marktr("Wikidata QIDs help link OHM data to other databases."))
                 .primitives(p);
@@ -557,6 +565,24 @@ public class TagConsistencyTest extends Test {
      */
     private static boolean isChronologyRelation(OsmPrimitive p) {
         return p instanceof Relation && "chronology".equals(p.get("type"));
+    }
+
+    /**
+     * True if the primitive is a member of a {@code type=chronology}
+     * relation that itself carries a {@code wikidata} tag. Used by the
+     * missing-wikidata rule (4302) to avoid flagging per-era members of a
+     * chronology that already carries the entity's identity on the
+     * chronology aggregator (issue #32, v0.9.3+).
+     */
+    private static boolean hasChronologyParentWithWikidata(OsmPrimitive p) {
+        for (OsmPrimitive parent : p.getReferrers()) {
+            if (parent instanceof Relation
+                && "chronology".equals(parent.get("type"))
+                && getNonEmpty(parent, "wikidata") != null) {
+                return true;
+            }
+        }
+        return false;
     }
 
     // --- Helpers -------------------------------------------------------------

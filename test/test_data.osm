@@ -39717,4 +39717,35 @@
     <tag k='start_date' v='-123456' />
     <tag k='source' v='https://example.com/bare-neg-6digit' />
   </node>
+  <node id='9101530' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Notable named building with no wikidata - issue 32 warning not error' />
+    <tag k='building' v='yes' />
+    <tag k='historic' v='castle' />
+    <tag k='start_date' v='1500' />
+    <tag k='source' v='https://example.com/notable-no-wikidata' />
+  </node>
+  <node id='9101531' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Chronology member no wikidata - issue 32 silent' />
+    <tag k='building' v='yes' />
+    <tag k='historic' v='castle' />
+    <tag k='start_date' v='1500' />
+    <tag k='end_date' v='1700' />
+    <tag k='source' v='https://example.com/chron-member' />
+  </node>
+  <node id='9101532' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Chronology member no wikidata era 2 - issue 32 silent' />
+    <tag k='building' v='yes' />
+    <tag k='historic' v='castle' />
+    <tag k='start_date' v='1700' />
+    <tag k='end_date' v='1900' />
+    <tag k='source' v='https://example.com/chron-member-2' />
+  </node>
+  <relation id='9101533' visible='true' version='1'>
+    <member type='node' ref='9101531' role='' />
+    <member type='node' ref='9101532' role='' />
+    <tag k='type' v='chronology' />
+    <tag k='name' v='Chronology aggregator - exempts members from wikidata rule' />
+    <tag k='wikidata' v='Q12345' />
+    <tag k='source' v='https://example.com/chron-aggregator' />
+  </relation>
 </osm>

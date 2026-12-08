@@ -2,13 +2,10 @@ E   n/2083309640   [ohm] Invalid date - *_date; fixable, please review   end_dat
 E   n/2083309641   [ohm] Invalid date - *_date; fixable, please review   start_date=2007..2008-10-16 ? start_date=2007, start_date:edtf=2007/2008-10-16, start_date:raw=2007..2008-10-16
 E   n/2083309798   [ohm] Invalid date - *_date; fixable, please review   end_date=500 ? end_date=0500, end_date:edtf=(absent), end_date:raw=500
 E   n/2083309798   [ohm] Invalid date - *_date; fixable, please review   start_date=273 BC ? start_date=-0272, start_date:edtf=(absent), start_date:raw=273 BC
-E   n/2083309798   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2083309799   [ohm] Invalid date - *_date; fixable, please review   end_date=400 BC ? end_date=-0399, end_date:edtf=(absent), end_date:raw=400 BC
 E   n/2083309799   [ohm] Invalid date - *_date; fixable, please review   start_date=600 BC ? start_date=-0599, start_date:edtf=(absent), start_date:raw=600 BC
-E   n/2083309799   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2083309800   [ohm] Invalid date - *_date; fixable, please review   end_date=273 BC ? end_date=-0272, end_date:edtf=(absent), end_date:raw=273 BC
 E   n/2083309800   [ohm] Invalid date - *_date; fixable, please review   start_date=400 BC ? start_date=-0399, start_date:edtf=(absent), start_date:raw=400 BC
-E   n/2083309800   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2083360015   [ohm] Invalid date - *_date; fixable, please review   end_date=2016-07-30..2017-02 ? end_date=2017-02, end_date:edtf=2016-07-30/2017-02, end_date:raw=2016-07-30..2017-02
 E   n/2083408038   [ohm] Invalid date - *_date; fixable, please review   start_date=1962..1964-10 ? start_date=1962, start_date:edtf=1962/1964-10, start_date:raw=1962..1964-10
 E   n/2083408164   [ohm] Invalid date - *_date; fixable, please review   end_date=1986-05..2010 ? end_date=2010, end_date:edtf=1986-05/2010, end_date:raw=1986-05..2010
@@ -18,7 +15,6 @@ E   n/2083488581   [ohm] Invalid date - *_date; fixable, please review   start_d
 E   n/2083488584   [ohm] Invalid date - *_date; fixable, please review   start_date=1997-04-15..2002-01 ? start_date=1997-04-15, start_date:edtf=1997-04-15/2002-01, start_date:raw=1997-04-15..2002-01
 E   n/2083551264   [ohm] Invalid date - *_date; fixable, please review   end_date=1961..1983-04-01 ? end_date=1983-04-01, end_date:edtf=1961/1983-04-01, end_date:raw=1961..1983-04-01
 E   n/2083570152   [ohm] Invalid date - *_date cannot be read; unfixable, please review   start_date=romain cannot be normalized.
-E   n/2083570152   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2083576859   [ohm] Invalid date - *_date; fixable, please review   end_date=1984-02..2009 ? end_date=2009, end_date:edtf=1984-02/2009, end_date:raw=1984-02..2009
 E   n/2083576860   [ohm] Invalid date - *_date; fixable, please review   start_date=1984..2009-01 ? start_date=1984, start_date:edtf=1984/2009-01, start_date:raw=1984..2009-01
 E   n/2083579133   [ohm] Invalid date - *_date; fixable, please review   end_date=2003..2015-04 ? end_date=2015-04, end_date:edtf=2003/2015-04, end_date:raw=2003..2015-04
@@ -51,7 +47,6 @@ E   n/2088092554   [ohm] Invalid date - *_date; fixable, please review   start_d
 E   n/2088126233   [ohm] Invalid date - *_date; fixable, please review   end_date=1979-02..1984 ? end_date=1984, end_date:edtf=1979-02/1984, end_date:raw=1979-02..1984
 E   n/2088126936   [ohm] Invalid date - *_date; fixable, please review   start_date=2008-10..2009-04 ? start_date=2008-10, start_date:edtf=2008-10/2009-04, start_date:raw=2008-10..2009-04
 E   n/2090178444   [ohm] Invalid date - 5+ digit number; unfixable, please review   end_date=Q1438579 contains a run of 5 or more digits and is not valid EDTF. Review and correct manually.
-E   n/2090178444   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2090339577   [ohm] Invalid date - *_date; fixable, please review   end_date=2008-10..2009-04 ? end_date=2009-04, end_date:edtf=2008-10/2009-04, end_date:raw=2008-10..2009-04
 E   n/2090339577   [ohm] Invalid date - *_date; fixable, please review   start_date=1981-06..1988-12 ? start_date=1981-06, start_date:edtf=1981-06/1988-12, start_date:raw=1981-06..1988-12
 E   n/2090339578   [ohm] Invalid date - *_date; fixable, please review   end_date=1981-06..1988-12 ? end_date=1988-12, end_date:edtf=1981-06/1988-12, end_date:raw=1981-06..1988-12
@@ -69,23 +64,16 @@ E   n/2091813676   [ohm] Invalid date - *_date; fixable, please review   start_d
 E   n/2092258596   [ohm] Invalid date - *_date; fixable, please review   start_date=1869.. 1913 ? start_date=1869, start_date:edtf=1869/1913, start_date:raw=1869.. 1913
 E   n/2093040334   [ohm] Invalid date - *_date; fixable, please review   end_date=1940.. 44 ? end_date=0044, end_date:edtf=1940/0044, end_date:raw=1940.. 44
 E   n/2093410718   [ohm] Invalid date - *_date; fixable, please review   start_date=1930_01 ? start_date=1930-01, start_date:edtf=(absent), start_date:raw=1930_01
-E   n/2093410718   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2094044503   [ohm] Invalid date - *_date; fixable, please review   end_date=~C20 ? end_date=1999, end_date:edtf=1900~/1999~, end_date:raw=~C20
 E   n/2094044503   [ohm] Invalid date - *_date; fixable, please review   start_date=~C19 ? start_date=1800, start_date:edtf=1800~/1899~, start_date:raw=~C19
 E   n/2094484687   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date=1969-21-31: month 21 is out of range. Trim to 1969?
 E   n/2094588076   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=2014;2011 cannot be normalized.
 E   n/2094607754   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=K?hlen cannot be normalized.
-E   n/2094607754   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2094607755   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=K?hlen cannot be normalized.
-E   n/2094607755   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2094607756   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=K?hlen cannot be normalized.
-E   n/2094607756   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2094801175   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=Str?lkehmen cannot be normalized.
-E   n/2094801175   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2094801176   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=Schillgallen cannot be normalized.
-E   n/2094801176   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2095255934   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=L?ven cannot be normalized.
-E   n/2095255934   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2095855448   [ohm] Invalid date - *_date; fixable, please review   start_date=..1922 ? start_date=1922, start_date:edtf=/1922, start_date:raw=..1922
 E   n/2096758288   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date=1906-99-99: month 99 is out of range. Trim to 1906?
 E   n/2096769425   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   start_date=1975-99-99: month 99 is out of range. Trim to 1975?
@@ -155,57 +143,35 @@ E   n/2097395809   [ohm] Invalid date - invalid month in start_date or end_date;
 E   n/2097395820   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   end_date=1972-09-99: day 99 is out of range. Trim to 1972-09?
 E   n/2097395885   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   end_date=1972-09-99: day 99 is out of range. Trim to 1972-09?
 E   n/2097432370   [ohm] Invalid date - *_date; fixable, please review   end_date=~-0180 ? end_date=-0180, end_date:edtf=-0180~, end_date:raw=~-0180
-E   n/2097432370   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2097432371   [ohm] Invalid date - *_date; fixable, please review   start_date=~-0180 ? start_date=-0180, start_date:edtf=-0180~, start_date:raw=~-0180
-E   n/2097432371   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2099636151   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   start_date=1969-28-10: month 28 is out of range. Trim to 1969?
-E   n/2099636151   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2100388429   [ohm] Invalid date - *_date; fixable, please review   end_date=1978 -05-28 ? end_date=1978-05-28, end_date:edtf=(absent), end_date:raw=1978 -05-28
 E   n/2101980511   [ohm] Invalid date - *_date; fixable, please review   start_date=c11 ? start_date=1000, start_date:edtf=10XX, start_date:raw=c11
-E   n/2101980511   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   n/2110642148   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2118101595   [ohm] Invalid date - *_date; fixable, please review   start_date=2004/11/12 ? start_date=2004-11-12, start_date:edtf=(absent), start_date:raw=2004/11/12
 E   n/2123029934   [ohm] Invalid date - *_date; fixable, please review   start_date=2021 May 01 ? start_date=2021-05-01, start_date:edtf=(absent), start_date:raw=2021 May 01
 E   n/2123283531   [ohm] Invalid date - *_date cannot be read; unfixable, please review   start_date=soon cannot be normalized.
 E   n/2125545168   [ohm] Invalid date - *_date; fixable, please review   start_date=1850-1900 ? start_date=1850, start_date:edtf=1850/1900, start_date:raw=1850-1900
 E   n/2125545577   [ohm] Invalid date - *_date; fixable, please review   start_date=2003-03..2003-04 ? start_date=2003-03, start_date:edtf=2003-03/2003-04, start_date:raw=2003-03..2003-04
-E   n/2125545577   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2127746692   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   end_date=1958~ ? end_date=1958, end_date:edtf=1958~
 E   n/2127746692   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1958~ ? start_date=1958, start_date:edtf=1958~
-E   n/2127746692   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2130215721   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=Mazz cannot be normalized.
-E   n/2130215721   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131270356   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   end_date=1892/1937 ? end_date=1937, end_date:edtf=1892/1937
-E   n/2131270356   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131270357   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   end_date=1892/1937 ? end_date=1937, end_date:edtf=1892/1937
-E   n/2131270357   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131448895   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   end_date=1998-01-95: day 95 is out of range. Trim to 1998-01?
 E   n/2131726255   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726255   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726256   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726256   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726257   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726257   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726258   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726258   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726259   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726259   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726260   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726260   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726261   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726261   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726262   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726262   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726263   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726263   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131726264   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   n/2131726264   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2131847725   [ohm] Invalid date - *_date; fixable, please review   start_date=1760-1775 ? start_date=1760, start_date:edtf=1760/1775, start_date:raw=1760-1775
 E   n/2131977300   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   start_date=1944-30-12: month 30 is out of range. Trim to 1944?
-E   n/2131977300   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2136796622   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1900 ? start_date=1880, start_date:edtf=1880/1900
 E   n/2137237650   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=...15/11/1997 is not valid EDTF. Normalize to /1997-11-15 and preserve original in end_date:edtf:raw?
-E   n/2141928474   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/2143549416   [ohm] Invalid date - *_date cannot be read; unfixable, please review   start_date=TEMP cannot be normalized.
 E   n/2146065865   [ohm] Invalid date - *_date; fixable, please review   start_date=29/11/2024 ? start_date=2024-11-29, start_date:edtf=(absent), start_date:raw=29/11/2024
 E   n/2146375655   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   end_date=/1850 ? end_date=1850, end_date:edtf=/1850
@@ -314,17 +280,9 @@ E   n/9000282   [ohm] Invalid date - *_date; fixable, please review   start_date
 E   n/9000283   [ohm] Invalid date - *_date; fixable, please review   end_date=?/1925-12 ? end_date=1925-12, end_date:edtf=/1925-12, end_date:raw=?/1925-12
 E   n/9100221   [ohm] Chronology - member duplicate to its predecessor; unfixable, please review   Member n/9100222 (1850..1900) is identical to its predecessor n/9100221 (1800..1850) in every tag except date-related fields. If the entity did not change, do not split it into separate chronology members.
 E   n/9100222   [ohm] Chronology - member duplicate to its predecessor; unfixable, please review   Member n/9100222 (1850..1900) is identical to its predecessor n/9100221 (1800..1850) in every tag except date-related fields. If the entity did not change, do not split it into separate chronology members.
-E   n/9100502   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   n/9100503   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   n/9100801   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   n/9100802   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   n/9100811   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   n/9100812   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/9100901   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=5 - 1 BCE is not valid EDTF. Normalize to -0004/0000 and preserve original in start_date:edtf:raw?
-E   n/9100901   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/9100902   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=1900/..~ is not valid EDTF. Normalize to 1900/ and preserve original in start_date:edtf:raw?
 E   n/9100903   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=[1900-1950] is not valid EDTF. Normalize to 1900/1950 and preserve original in start_date:edtf:raw?
-E   n/9100903   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/9100904   [ohm] Invalid date - *_date; fixable, please review   start_date=1944..48: abbreviated-tail range; rewrite as start_date=1944, start_date:edtf=1944/1948, start_date:raw=1944..48?
 E   n/9100905   [ohm] Invalid date - *_date; unfixable, please review   start_date=1985..05: abbreviated-tail range crosses a century boundary -- intended end year is ambiguous. Rewrite as start_date=YYYY/YYYY (e.g. full years).
 E   n/9100910   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=.1900 is not valid EDTF. Normalize to /1900 and preserve original in end_date:edtf:raw?
@@ -353,7 +311,6 @@ E   n/9100933   [ohm] Invalid date - *_date:edtf; fixable, please review   end_d
 E   n/9100934   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=early 1 BC is not valid EDTF. Normalize to 0000-01/0000-04 and preserve original in end_date:edtf:raw?
 E   n/9100935   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=mid 197X is not valid EDTF. Normalize to 1973~/1976~ and preserve original in end_date:edtf:raw?
 E   n/9100936   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=MID 197x is not valid EDTF. Normalize to 1973~/1976~ and preserve original in end_date:edtf:raw?
-E   n/9100954   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/9101000   [ohm] Invalid date - *_date; fixable, please review   start_date=~1900-05 ? start_date=1900-05, start_date:edtf=1900-05~, start_date:raw=~1900-05
 E   n/9101001   [ohm] Date normalization - *_date:edtf not canonical; autofix to canonical form   end_date:edtf=~1900-05 is valid EDTF but not canonical. Normalize to 1900-05~ and preserve original in end_date:edtf:raw?
 E   n/9101002   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=~1848-1854 is not valid EDTF. Normalize to 1848~/1854 and preserve original in end_date:edtf:raw?
@@ -364,7 +321,6 @@ E   n/9101071   [ohm] Invalid date - *_date:edtf; fixable, please review   end_d
 E   n/9101072   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=late 850s BC is not valid EDTF. Normalize to -0859~/-0857~ and preserve original in end_date:edtf:raw?
 E   n/9101073   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=early C6 BC is not valid EDTF. Normalize to -0529~/-0500~ and preserve original in end_date:edtf:raw?
 E   n/9101074   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=mid C6 BC is not valid EDTF. Normalize to -0569~/-0530~ and preserve original in end_date:edtf:raw?
-E   n/9101111   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/9101120   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=[1900.1950] is not valid EDTF. Normalize to 1900/1950 and preserve original in end_date:edtf:raw?
 E   n/9101121   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=[1900-05.1950-08] is not valid EDTF. Normalize to 1900-05/1950-08 and preserve original in end_date:edtf:raw?
 E   n/9101122   [ohm] Invalid date - *_date:edtf; fixable, please review   end_date:edtf=[1900-05-15.1950-08-20] is not valid EDTF. Normalize to 1900-05-15/1950-08-20 and preserve original in end_date:edtf:raw?
@@ -380,7 +336,6 @@ E   n/9101150   [ohm] Invalid date - *_date; fixable, please review   start_date
 E   n/9101151   [ohm] Invalid date - *_date; fixable, please review   start_date=after -0799 ? start_date=-0799, start_date:edtf=-0799/, start_date:raw=after -0799
 E   n/9101152   [ohm] Invalid date - *_date; fixable, please review   start_date=by -0799 ? start_date=-0799, start_date:edtf=/-0799, start_date:raw=by -0799
 E   n/9101153   [ohm] Invalid date - *_date; fixable, please review   start_date=after -799 ? start_date=-0799, start_date:edtf=-0799/, start_date:raw=after -799
-E   n/9101200   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   n/9101472   [ohm] Invalid date - *_date:edtf; fixable, please review   start_date:edtf=[..-10000] is not valid EDTF. Normalize to /Y-10000 and preserve original in start_date:edtf:raw?
 E   n/9101473   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=Y-10000 ? start_date=-10000, start_date:edtf=Y-10000
 E   n/9101474   [ohm] Invalid date - *_date is a long year outside the plain-ISO range; unfixable, please review   start_date=Y20251 is a long year (|year| > 9999). start_date accepts only 4-digit plain ISO years; move to start_date:edtf or correct.
@@ -394,11 +349,8 @@ E   r/2660797   [ohm] Invalid date - *_date cannot be read; unfixable, please re
 E   r/2691043   [ohm] Invalid date - end_date=present; autofix to no end_date   end_date=present means an ongoing feature. Clear base and :edtf, mark with :raw=present?
 E   r/2692209   [ohm] Invalid date - *_date; fixable, please review   start_date=1700-1800 ? start_date=1700, start_date:edtf=1700/1800, start_date:raw=1700-1800
 E   r/2693810   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date=1933-00-00: month 0 is out of range. Trim to 1933?
-E   r/2693810   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2693811   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date=1933-00-00: month 0 is out of range. Trim to 1933?
-E   r/2693811   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2696446   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   end_date=1882-01-32: day 32 is out of range. Trim to 1882-01?
-E   r/2696446   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2698621   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   end_date=1918-10-99: day 99 is out of range. Trim to 1918-10?
 E   r/2698622   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   start_date=1925-09-99: day 99 is out of range. Trim to 1925-09?
 E   r/2698625   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date=9999-99-99: month 99 is out of range. Trim to 9999?
@@ -407,49 +359,26 @@ E   r/2700591   [ohm] Invalid date - *_date; fixable, please review   start_date
 E   r/2700593   [ohm] Invalid date - *_date; fixable, please review   start_date=C19 ? start_date=1800, start_date:edtf=18XX, start_date:raw=C19
 E   r/2702880   [ohm] Invalid date - *_date; fixable, please review   start_date=C19 ? start_date=1800, start_date:edtf=18XX, start_date:raw=C19
 E   r/2736516   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=1993) cannot be normalized.
-E   r/2736516   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2742420   [ohm] Invalid date - *_date; fixable, please review   end_date=2020-12- 31 ? end_date=2020-12-31, end_date:edtf=(absent), end_date:raw=2020-12- 31
-E   r/2742420   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2747751   [ohm] Invalid date - *_date; fixable, please review   start_date=c1920 ? start_date=1920, start_date:edtf=1920~, start_date:raw=c1920
-E   r/2747751   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2796293   [ohm] Invalid date - *_date; fixable, please review   start_date=1716/17: abbreviated-tail range; rewrite as start_date=1716, start_date:edtf=1716/1717, start_date:raw=1716/17?
-E   r/2796293   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2825526   [ohm] Invalid date - invalid month in start_date or end_date; autofix to YYYY   end_date=1959-90-15: month 90 is out of range. Trim to 1959?
 E   r/2849295   [ohm] Invalid date - *_date; fixable, please review   end_date=1930-0630: missing hyphen between month and day; rewrite as end_date=1930-06-30?
 E   r/2849295   [ohm] Invalid date - *_date; fixable, please review   start_date=0 ? start_date=0000, start_date:edtf=(absent), start_date:raw=0
-E   r/2849295   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2849516   [ohm] Invalid date - *_date; fixable, please review   end_date=1930-0630: missing hyphen between month and day; rewrite as end_date=1930-06-30?
 E   r/2849516   [ohm] Invalid date - *_date; fixable, please review   start_date=0 ? start_date=0000, start_date:edtf=(absent), start_date:raw=0
-E   r/2849516   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2867823   [ohm] Invalid date - *_date; fixable, please review   start_date=199x ? start_date=1990, start_date:edtf=199X, start_date:raw=199x
 E   r/2887877   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   end_date=1891-05-91: day 91 is out of range. Trim to 1891-05?
-E   r/2887877   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2890388   [ohm] Invalid date - *_date; fixable, please review   start_date=first half of 1940 ? start_date=1940-01, start_date:edtf=1940-01/1940-06, start_date:raw=first half of 1940
-E   r/2890388   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2893868   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=/2013 ? start_date=2013, start_date:edtf=/2013
-E   r/2893868   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/2893869   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   end_date=/2013 ? end_date=2013, end_date:edtf=/2013
 E   r/2893869   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=/1963 ? start_date=1963, start_date:edtf=/1963
-E   r/2893869   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9000026   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9000030   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   r/9000040   [ohm] Chronology - boundary chronology has non-relation members; unfixable, please review   Boundary chronology relation r/9000040 has non-relation member(s): w/9000044. Boundary chronologies should only contain relation members (typically other type=boundary relations representing the entity at different periods in time).
-E   r/9000040   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9000045   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9000046   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9100720   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9100990   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9101095   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9101220   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9101250   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9101280   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-E   r/9101281   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/127598699   [ohm] Invalid date - invalid day in start_date or end_date; autofix to YYYY-MM   end_date=2200-05-32: day 32 is out of range. Trim to 2200-05?
 E   w/198163917   [ohm] Invalid date - *_date; fixable, please review   end_date=4C ? end_date=0399, end_date:edtf=03XX, end_date:raw=4C
 E   w/198163917   [ohm] Invalid date - *_date; fixable, please review   start_date=1C ? start_date=0000, start_date:edtf=00XX, start_date:raw=1C
 E   w/198164162   [ohm] Invalid date - *_date; fixable, please review   end_date=260 ? end_date=0260, end_date:edtf=(absent), end_date:raw=260
 E   w/198164162   [ohm] Invalid date - *_date; fixable, please review   start_date=mid 2C ? start_date=0130, start_date:edtf=0130~/0169~, start_date:raw=mid 2C
-E   w/198164162   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/198168262   [ohm] Invalid date - *_date; fixable, please review   start_date=500bc ? start_date=-0499, start_date:edtf=(absent), start_date:raw=500bc
 E   w/198168263   [ohm] Invalid date - *_date; fixable, please review   start_date=500bc ? start_date=-0499, start_date:edtf=(absent), start_date:raw=500bc
 E   w/198168264   [ohm] Invalid date - *_date; fixable, please review   start_date=500bc ? start_date=-0499, start_date:edtf=(absent), start_date:raw=500bc
@@ -562,7 +491,6 @@ E   w/198671538   [ohm] Invalid date - *_date; fixable, please review   end_date
 E   w/198671539   [ohm] Invalid date - *_date; fixable, please review   end_date=1862-09-17T06:45 ? end_date=1862-09-17, end_date:edtf=(absent), end_date:raw=1862-09-17T06:45
 E   w/198671540   [ohm] Invalid date - *_date; fixable, please review   end_date=1862-09-17T06:45 ? end_date=1862-09-17, end_date:edtf=(absent), end_date:raw=1862-09-17T06:45
 E   w/198675380   [ohm] Invalid date - *_date cannot be read; unfixable, please review   end_date=2021-09-026 cannot be normalized.
-E   w/198675380   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/198691395   [ohm] Invalid date - *_date; fixable, please review   start_date=~C19 ? start_date=1800, start_date:edtf=1800~/1899~, start_date:raw=~C19
 E   w/198698021   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   end_date=1952/ ? end_date=1952, end_date:edtf=1952/
 E   w/198721090   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=/1834 ? start_date=1834, start_date:edtf=/1834
@@ -588,9 +516,7 @@ E   w/198746403   [ohm] Invalid date - invalid day in start_date or end_date; au
 E   w/198789762   [ohm] Invalid date - *_date; fixable, please review   end_date=between 2009 and 2015 ? end_date=2015, end_date:edtf=2009/2015, end_date:raw=between 2009 and 2015
 E   w/198789770   [ohm] Invalid date - *_date; fixable, please review   end_date=between 2015 and 2020 ? end_date=2020, end_date:edtf=2015/2020, end_date:raw=between 2015 and 2020
 E   w/198789772   [ohm] Invalid date - *_date; fixable, please review   end_date=between 2009 and 2015 ? end_date=2015, end_date:edtf=2009/2015, end_date:raw=between 2009 and 2015
-E   w/198789772   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/198789773   [ohm] Invalid date - *_date; fixable, please review   end_date=between 2009 and 2015 ? end_date=2015, end_date:edtf=2009/2015, end_date:raw=between 2009 and 2015
-E   w/198789773   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/198789782   [ohm] Invalid date - *_date; fixable, please review   end_date=ca 1971 ? end_date=1971, end_date:edtf=1971~, end_date:raw=ca 1971
 E   w/198789783   [ohm] Invalid date - *_date; fixable, please review   end_date=ca 1971 ? end_date=1971, end_date:edtf=1971~, end_date:raw=ca 1971
 E   w/198815637   [ohm] Invalid date - *_date; fixable, please review   end_date=2017-12-29..2020-03 ? end_date=2020-03, end_date:edtf=2017-12-29/2020-03, end_date:raw=2017-12-29..2020-03
@@ -701,7 +627,6 @@ E   w/200326892   [ohm] Invalid date - *_date cannot be read; unfixable, please 
 E   w/200326893   [ohm] Invalid date - *_date cannot be read; unfixable, please review   start_date=1868-02-29qq cannot be normalized.
 E   w/200326894   [ohm] Invalid date - *_date cannot be read; unfixable, please review   start_date=1868-02-29qq cannot be normalized.
 E   w/200493671   [ohm] Invalid date - *_date cannot be read; unfixable, please review   start_date=(1717), 1968 cannot be normalized.
-E   w/200493671   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200493679   [ohm] Invalid date - *_date; fixable, please review   start_date=1668 / 1900 ? start_date=1668, start_date:edtf=1668/1900, start_date:raw=1668 / 1900
 E   w/200493720   [ohm] Invalid date - *_date; fixable, please review   start_date=1780 / 1890 ? start_date=1780, start_date:edtf=1780/1890, start_date:raw=1780 / 1890
 E   w/200504605   [ohm] Invalid date - *_date cannot be read; unfixable, please review   start_date=1901-04-07;2014-06-29 cannot be normalized.
@@ -732,37 +657,21 @@ E   w/200914318   [ohm] Invalid date - *_date; fixable, please review   start_da
 E   w/200924284   [ohm] Invalid date - *_date; fixable, please review   start_date=1632 / 1687 ? start_date=1632, start_date:edtf=1632/1687, start_date:raw=1632 / 1687
 E   w/200924642   [ohm] Invalid date - *_date; fixable, please review   start_date=2024-Feb-15 ? start_date=2024-02-15, start_date:edtf=(absent), start_date:raw=2024-Feb-15
 E   w/200943805   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943805   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943806   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943806   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943807   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943807   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943808   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943808   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943809   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943809   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943810   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943810   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943811   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943811   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943812   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943812   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943813   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1888/1892 ? start_date=1888, start_date:edtf=1888/1892
-E   w/200943813   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943815   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1817/1823 ? start_date=1817, start_date:edtf=1817/1823
-E   w/200943815   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943816   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1930/1940 ? start_date=1930, start_date:edtf=1930/1940
-E   w/200943816   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943817   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1935/1940 ? start_date=1935, start_date:edtf=1935/1940
-E   w/200943817   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943818   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1935/1940 ? start_date=1935, start_date:edtf=1935/1940
-E   w/200943818   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943819   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1932/1939 ? start_date=1932, start_date:edtf=1932/1939
-E   w/200943819   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943820   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943820   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200943821   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1880/1891 ? start_date=1880, start_date:edtf=1880/1891
-E   w/200943821   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/200956381   [ohm] Invalid date - *_date; fixable, please review   end_date=275? ? end_date=0275, end_date:edtf=0275?, end_date:raw=275?
 E   w/200956381   [ohm] Invalid date - *_date; fixable, please review   start_date=110? ? start_date=0110, start_date:edtf=0110?, start_date:raw=110?
 E   w/200956382   [ohm] Invalid date - *_date; fixable, please review   end_date=275? ? end_date=0275, end_date:edtf=0275?, end_date:raw=275?
@@ -793,10 +702,8 @@ E   w/201186909   [ohm] Invalid date - *_date contains a readable EDTF date; fix
 E   w/201187243   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=[..1964] ? start_date=1964, start_date:edtf=[..1964]
 E   w/201200421   [ohm] Invalid date - *_date; fixable, please review   start_date=15 C ? start_date=1400, start_date:edtf=14XX, start_date:raw=15 C
 E   w/201216864   [ohm] Invalid date - *_date; fixable, please review   start_date=1613 / 1688 ? start_date=1613, start_date:edtf=1613/1688, start_date:raw=1613 / 1688
-E   w/201216864   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/201216866   [ohm] Invalid date - *_date; fixable, please review   start_date=1250 / 1570 ? start_date=1250, start_date:edtf=1250/1570, start_date:raw=1250 / 1570
 E   w/201216877   [ohm] Invalid date - *_date; fixable, please review   start_date=1394 / 1686 ? start_date=1394, start_date:edtf=1394/1686, start_date:raw=1394 / 1686
-E   w/201216877   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/201216895   [ohm] Invalid date - *_date; fixable, please review   start_date=1500 / 1550 ? start_date=1500, start_date:edtf=1500/1550, start_date:raw=1500 / 1550
 E   w/201216897   [ohm] Invalid date - *_date; fixable, please review   start_date=1800 / 1850 ? start_date=1800, start_date:edtf=1800/1850, start_date:raw=1800 / 1850
 E   w/201216901   [ohm] Invalid date - *_date; fixable, please review   start_date=1620 / 1910 ? start_date=1620, start_date:edtf=1620/1910, start_date:raw=1620 / 1910
@@ -821,7 +728,6 @@ E   w/201316381   [ohm] Invalid date - *_date; fixable, please review   start_da
 E   w/201324728   [ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review   start_date=1422/1423 ? start_date=1422, start_date:edtf=1422/1423
 E   w/201327661   [ohm] Invalid date - *_date; fixable, please review   end_date=1947/03/14 ? end_date=1947-03-14, end_date:edtf=(absent), end_date:raw=1947/03/14
 E   w/201327661   [ohm] Invalid date - *_date; fixable, please review   start_date=1932/10/01 ? start_date=1932-10-01, start_date:edtf=(absent), start_date:raw=1932/10/01
-E   w/201327661   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 E   w/201327664   [ohm] Invalid date - *_date; fixable, please review   end_date=1947/03/14 ? end_date=1947-03-14, end_date:edtf=(absent), end_date:raw=1947/03/14
 E   w/201327664   [ohm] Invalid date - *_date; fixable, please review   start_date=1932/10/01 ? start_date=1932-10-01, start_date:edtf=(absent), start_date:raw=1932/10/01
 E   w/201362983   [ohm] Invalid date - *_date; fixable, please review   end_date=1962-1968 ? end_date=1968, end_date:edtf=1962/1968, end_date:raw=1962-1968
@@ -886,8 +792,11 @@ W   n/1684872037   [ohm] Suspicious date - man-made object w/out start_date; unf
 W   n/2083309640   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2083309641   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2083309798   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2083309798   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2083309799   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2083309799   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2083309800   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2083309800   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2083360015   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2083408038   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2083408164   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
@@ -896,6 +805,7 @@ W   n/2083410897   [ohm] Missing tag - source on named feature; unfixable, pleas
 W   n/2083488581   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2083551264   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2083570152   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2083570152   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2083570152   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
 W   n/2083576859   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2083576860   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
@@ -922,6 +832,7 @@ W   n/2087600011   [ohm] Missing tag - source on named feature; unfixable, pleas
 W   n/2088126233   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2088126936   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2090178444   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2090178444   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2090218146   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/2090218164   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/2090218165   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
@@ -979,17 +890,24 @@ W   n/2090586932   [ohm] Missing tag - source on named feature; unfixable, pleas
 W   n/2092258596   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2093040334   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2093040334   [ohm] Suspicious date - 01-01 start_date; unfixable, please review   start_date=1930-01-01: Jan 1 is suspicious as a start_date ? often an artifact of false precision (someone typed YYYY-01-01 when they meant YYYY) but also a legitimate date for many real events (laws taking effect, fiscal year boundaries, etc.). If the exact day is unknown, manually trim to start_date=1930.
+W   n/2093410718   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2093731448   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2093731448   [ohm] Suspicious feature - 1 feature that should be 3; autofix by collapsing to min/max bounds   start_date=1943;1946;1954 and end_date=1945;1953;1977: looks like 3 features merged into one. The autofix collapses to start_date=1943 and end_date=1977 (min/max), preserves the originals in start_date:raw=1943;1946;1954 and end_date:raw=1945;1953;1977, and adds fixme=split into multiple features so the editor remembers the manual follow-up.
 W   n/2094044382   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/2094484687   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2094588076   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2094607754   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2094607754   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2094607755   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2094607755   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2094607756   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2094607756   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2094801175   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2094801175   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2094801176   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2094801176   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2095255934   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2095255934   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2096758288   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2097190429   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2097190430   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
@@ -998,13 +916,18 @@ W   n/2097190432   [ohm] Missing tag - source on named feature; unfixable, pleas
 W   n/2097190433   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2097190434   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2097386636   [ohm] Suspicious date - 01-01 start_date; unfixable, please review   start_date=1881-01-01: Jan 1 is suspicious as a start_date ? often an artifact of false precision (someone typed YYYY-01-01 when they meant YYYY) but also a legitimate date for many real events (laws taking effect, fiscal year boundaries, etc.). If the exact day is unknown, manually trim to start_date=1881.
+W   n/2097432370   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2097432370   [ohm] Source optimization - source contains multiple URLs; autofix by enumerating source:# keys   source=http://library.navoiy-uni.uz/files/kennedy%20j.%20the%20later%20kushans.pdf;https://en.wikipedia.org/wiki/History_of_Sialkot: enumerate into source, source:1, source:2, ...?
+W   n/2097432371   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2097432371   [ohm] Source optimization - source contains multiple URLs; autofix by enumerating source:# keys   source=http://library.navoiy-uni.uz/files/kennedy%20j.%20the%20later%20kushans.pdf;https://en.wikipedia.org/wiki/History_of_Sialkot: enumerate into source, source:1, source:2, ...?
 W   n/2099636151   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2099636151   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2100388429   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2101980511   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2101980511   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2101980511   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
 W   n/2110642148   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2110642148   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2119506949   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/2119506950   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2119506950   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
@@ -1023,33 +946,49 @@ W   n/2123283531   [ohm] Missing tag - source on named feature; unfixable, pleas
 W   n/2125545168   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2125545168   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=memorial: confirm the entity has actually passed into history before applying this tag.
 W   n/2125545577   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2125545577   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2125545577   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=memorial: confirm the entity has actually passed into history before applying this tag.
 W   n/2126000459   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
+W   n/2127746692   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2127746692   [ohm] Suspicious date - start_date = end_date; unfixable, please review   did this feature exist for just 1 day/month/year?
+W   n/2130215721   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131270356   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131270356   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131270357   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131270357   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131448895   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2131726255   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726255   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726255   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726256   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726256   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726256   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726257   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726257   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726257   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726258   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726258   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726258   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726259   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726259   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726259   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726260   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726260   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726260   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726261   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726261   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726261   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726262   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726262   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726262   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726263   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726263   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726263   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131726264   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131726264   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131726264   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   n/2131977300   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2131977300   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2131977300   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=crash_site: confirm the entity has actually passed into history before applying this tag.
 W   n/2136796622   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/2137045661   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
@@ -1065,6 +1004,7 @@ W   n/2139812226   [ohm] Suspicious date - man-made object w/out start_date; unf
 W   n/2141594252   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=1830~ is not plain ISO. Set start_date=1830 (start_date:edtf=1830/1832 unchanged)?
 W   n/2141928474   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   end_date=1872/07-15 is not plain ISO. Set end_date=1872-07-15 and clear redundant end_date:edtf (was 1872-07-15)?
 W   n/2141928474   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   n/2141928474   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/2147361393   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/616795433   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   n/616795433   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
@@ -1152,24 +1092,32 @@ W   n/9100102   [ohm] Chronology - gap between parent start & oldest member; aut
 W   n/9100102   [ohm] Suspicious date - end_date >10 year into the future; autofix by deleting the key   end_date=2050 is more than ten years in the future. Delete the key?
 W   n/9100301   [ohm] Chronology - member without dates; unfixable, please review   Member n/9100301 of chronology relation r/9100310 has neither start_date nor end_date.
 W   n/9100302   [ohm] Chronology - gap between parent start & oldest member; autofix by recomputing parent dates from member envelope   Chronology relation r/9100310 starts at 1700 but oldest member n/9100302 starts at 1900, leaving a 199 year(s) gap at the start of the chronology.
+W   n/9100502   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   n/9100503   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100504   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/9100504   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
 W   n/9100601   [ohm] Name warning - "historic" in name; unfixable, please confirm object was historic at these times.   name=Historic House: "historic" in a name often reflects a present-day perspective. In OHM, confirm the entity was actually called this at the time it existed.
 W   n/9100602   [ohm] Name warning - "historic" in name; unfixable, please confirm object was historic at these times.   name=Historical Society Building: "historic" in a name often reflects a present-day perspective. In OHM, confirm the entity was actually called this at the time it existed.
 W   n/9100603   [ohm] Name warning - "historic" in name; unfixable, please confirm object was historic at these times.   name=Prehistoric Cave: "historic" in a name often reflects a present-day perspective. In OHM, confirm the entity was actually called this at the time it existed.
+W   n/9100801   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100801   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   start_date:edtf=-07XX: negative year with X digit(s). Bounds are -0799 (earlier) to -0700 (later). Replace with -0799/-0700?
 W   n/9100801   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=archaeological_site: confirm the entity has actually passed into history before applying this tag.
+W   n/9100802   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100802   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   end_date:edtf=-123X: negative year with X digit(s). Bounds are -1239 (earlier) to -1230 (later). Replace with -1239/-1230?
 W   n/9100802   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=archaeological_site: confirm the entity has actually passed into history before applying this tag.
 W   n/9100803   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   birth_date:edtf=-05XX: negative year with X digit(s). Bounds are -0599 (earlier) to -0500 (later). Replace with -0599/-0500?
+W   n/9100811   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100811   [ohm] Suspicious date - *_date:edtf with ? at interval endpoint; autofix by stripping ?   start_date:edtf=?/1900: ? is not a valid EDTF interval endpoint. Strip ? to get open-ended form /1900
 W   n/9100811   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/9100811   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=bridge: confirm the entity has actually passed into history before applying this tag.
+W   n/9100812   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100812   [ohm] Suspicious date - *_date:edtf with ? at interval endpoint; autofix by stripping ?   end_date:edtf=1850/?: ? is not a valid EDTF interval endpoint. Strip ? to get open-ended form 1850/
 W   n/9100812   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=yes: confirm the entity has actually passed into history before applying this tag.
+W   n/9100901   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100901   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/9100901   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=archaeological_site: confirm the entity has actually passed into history before applying this tag.
 W   n/9100902   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
+W   n/9100903   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100903   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   n/9100906   [ohm] Suspicious date range - >100 year EDTF range in start or end; unfixable, please review   start_date:edtf=1800/1950: interval spans 150 years.
 W   n/9100907   [ohm] Ambiguous date - YYYY-MM..MM tail could be month or year; unfixable, please review   end_date:edtf=1904-05..08: tail "08" could be a month sharing the year prefix (1904-05/1904-08) or a 2-digit year sharing the century prefix (1904-05/1908). Manual review needed: rewrite the value explicitly.
@@ -1189,6 +1137,7 @@ W   n/9100951   [ohm] Source optimization - source contains multiple URLs; autof
 W   n/9100952   [ohm] Source mismatch - source contains multiple text strings separated by semicolons; unfixable, please review   start_date:source=Archive folder 12; Field notes 1923: semicolons in text are ambiguous. If these are separate sources, split manually into start_date:source, start_date:source:1, start_date:source:2, ?; if the semicolons are punctuation in a single citation, leave alone.
 W   n/9100953   [ohm] Source mismatch - source contains multiple values of different types; unfixable, please review   start_date:source=https://example.com/a; USGS topo; https://example.com/b: 3 or more items mixing URLs and text. Manual review needed ? split into start_date:source, start_date:source:N, start_date:source:url, start_date:source:N:url as appropriate.
 W   n/9100954   [ohm] Missing tag - wikidata, referenced in source keys; fixable, please review   start_date:source=wikidata: derive 'wikidata=Q?' by looking up the wikipedia article on the Wikidata API.
+W   n/9100954   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9100955   [ohm] Missing tag - wikidata, referenced in source keys; unfixable, please review & add tag   start_date:source=wikidata: please add an appropriate 'wikidata' tag.
 W   n/9100960   [ohm] Name warning - dates in name; autofix by stripping the date range   name=Asymmetric range YM-Y - World War 1 (1914-07-1918): dates in names are discouraged; move to start_date / end_date. Strip the date range to leave name=Asymmetric range YM-Y - World War 1?
 W   n/9100961   [ohm] Name warning - dates in name; autofix by stripping the date range   name=Asymmetric range Y-YM - Russian Revolution (1917-1923-12): dates in names are discouraged; move to start_date / end_date. Strip the date range to leave name=Asymmetric range Y-YM - Russian Revolution?
@@ -1219,6 +1168,7 @@ W   n/9101100   [ohm] Suspicious date - negative *_date:edtf with X digit(s); au
 W   n/9101101   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   start_date:edtf=-7XX: negative year with X digit(s). Bounds are -0799 (earlier) to -0700 (later). Replace with -0799/-0700?
 W   n/9101102   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   end_date:edtf=-7X: negative year with X digit(s). Bounds are -0079 (earlier) to -0070 (later). Replace with -0079/-0070?
 W   n/9101110   [ohm] Malformed tag - wikipedia value is not <lang>:<title>; unfixable, please review   wikipedia=https://en.wikipedia.org/wiki/Eiffel_Tower is not in the expected '<lang>:<title>' format (e.g. 'en:Eiffel Tower'). Downstream lookups will fail.
+W   n/9101111   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9101140   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=19xx implies end_date=1999.
 W   n/9101141   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=19xX implies end_date=1999.
 W   n/9101142   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   end_date:edtf=-6xx: negative year with X digit(s). Bounds are -0699 (earlier) to -0600 (later). Replace with -0699/-0600?
@@ -1230,6 +1180,7 @@ W   n/9101155   [ohm] Suspicious date - negative *_date:edtf with X digit(s); au
 W   n/9101156   [ohm] Suspicious date - negative *_date:edtf with X digit(s); autofix to EDTF range   end_date=-6XX: negative year with X digit(s). Bounds are -0699 (earlier) to -0600 (later). Replace with -0699/-0600?
 W   n/9101200   [ohm] Boundary geometry - node has non-date/non-source tags; autofix by moving tags to a new node   Boundary-member node has 3 tag(s) unrelated to date or source (name, place, population). Move all tags to a new node at the same location, leaving only date/source tags here?
 W   n/9101200   [ohm] Boundary geometry - node joined to both boundary and non-boundary ways; autofix by cloning   Node is shared between 1 boundary way and 1 non-boundary way. Boundary geometry should be separate from the other features passing through this point. Clone the node onto the boundary side?
+W   n/9101200   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   n/9101470   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=Y-10000 implies start_date=-10000.
 W   n/9101471   [ohm] Date mismatch - *_date:edtf & no *_date tag; unfixable, please review   start_date:edtf=Y20251 is a long year (|year| > 9999). start_date accepts only 4-digit plain ISO years, so no base can be auto-derived. Manual review needed.
 W   n/9101480   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   end_date:edtf=1920/1940 implies end_date=1940.
@@ -1243,28 +1194,50 @@ W   n/9101491   [ohm] Suspicious date - start_date > end_date; autofix by swappi
 W   n/9101500   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=1974-12-23T12:00 implies start_date=1974-12-23.
 W   n/9101501   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=2002-09-20T10:00:00 implies start_date=2002-09-20.
 W   n/9101502   [ohm] Date mismatch - *_date:edtf & no *_date tag; autofix by deriving *_date from *_date:edtf   start_date:edtf=2013-07-19T12:00Z implies start_date=2013-07-19.
+W   n/9101530   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   n/9101530   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
+W   n/9101531   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
+W   n/9101532   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
 W   r/2692209   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2693810   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2693810   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2693811   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2693811   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2696446   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2696446   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2736516   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2736516   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2742420   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2742420   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2747751   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2747751   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2796293   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2796293   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2796293   [ohm] Suspicious member - role=label; unfixable, please review   OHM servers automatically generate label points; only use these when necessary. To verify, download all parent relations of this label object (File ? Download parent relations / ways). role=label members on this relation: n/2110642148.
 W   r/2849295   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2849295   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2849516   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2849516   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   r/2887877   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2890388   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/2890388   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2890388   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=bunker: confirm the entity has actually passed into history before applying this tag.
 W   r/2893864   [ohm] Chronology - member without dates; unfixable, please review   Member r/2893864 of chronology relation r/2893869 has neither start_date nor end_date.
 W   r/2893865   [ohm] Chronology - member without dates; unfixable, please review   Member r/2893865 of chronology relation r/2893869 has neither start_date nor end_date.
 W   r/2893866   [ohm] Chronology - member without dates; unfixable, please review   Member r/2893866 of chronology relation r/2893868 has neither start_date nor end_date.
 W   r/2893867   [ohm] Chronology - member without dates; unfixable, please review   Member r/2893867 of chronology relation r/2893868 has neither start_date nor end_date.
+W   r/2893868   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   r/2893869   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   r/9000026   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9000030   [ohm] Chronology - gap between latest member end & parent end; autofix by recomputing parent dates from member envelope   Latest member n/9000032 (in chronology relation r/9000030) ends at 1900 but the chronology's end_date is 2000, leaving a 99 year(s) gap at the end of the chronology.
 W   r/9000030   [ohm] Chronology - gap between parent start & oldest member; autofix by recomputing parent dates from member envelope   Chronology relation r/9000030 starts at 1500 but oldest member n/9000031 starts at 1800, leaving a 299 year(s) gap at the start of the chronology.
+W   r/9000030   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   r/9000040   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9000045   [ohm] Chronology - member date range overlap; unfixable, please review   Members r/9000045 (1800..1850) and w/9000044 (1800..1900) have overlapping date ranges in chronology relation r/9000040.
+W   r/9000045   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9000045   [ohm] Name warning - dates in name; autofix by stripping the date range   name=Boundary chronology member 1 1800-1850: dates in names are discouraged; move to start_date / end_date. Strip the date range to leave name=Boundary chronology member 1?
 W   r/9000046   [ohm] Chronology - member date range overlap; unfixable, please review   Members r/9000046 (1850..1900) and w/9000044 (1800..1900) have overlapping date ranges in chronology relation r/9000040.
+W   r/9000046   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9000046   [ohm] Name warning - dates in name; autofix by stripping the date range   name=Boundary chronology member 2 1850-1900: dates in names are discouraged; move to start_date / end_date. Strip the date range to leave name=Boundary chronology member 2?
 W   r/9100020   [ohm] Chronology - gap between latest member end & parent end; autofix by recomputing parent dates from member envelope   Latest member n/9100011 (in chronology relation r/9100020) ends at 1950 but the chronology's end_date is 2000, leaving a 49 year(s) gap at the end of the chronology.
 W   r/9100020   [ohm] Chronology - member date range outside parent chronology range; autofix by recomputing parent dates from member envelope   Member n/9100011 outside parent range [1900..2000]: start_date=1850 before parent start 1900.
@@ -1283,23 +1256,31 @@ W   r/9100110   [ohm] Chronology - gap between parent start & oldest member; aut
 W   r/9100110   [ohm] Suspicious date - end_date >10 year into the future; autofix by deleting the key   end_date=2050 is more than ten years in the future. Delete the key?
 W   r/9100210   [ohm] Suspicious member - role=label; unfixable, please review   OHM servers automatically generate label points; only use these when necessary. To verify, download all parent relations of this label object (File ? Download parent relations / ways). role=label members on this relation: n/9100201.
 W   r/9100310   [ohm] Chronology - gap between parent start & oldest member; autofix by recomputing parent dates from member envelope   Chronology relation r/9100310 starts at 1700 but oldest member n/9100302 starts at 1900, leaving a 199 year(s) gap at the start of the chronology.
+W   r/9100720   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9100990   [ohm] Chronology - relation has no members; unfixable, please review   Chronology relation has no members. Add the constituent features as members, or delete this relation if it's no longer needed.
+W   r/9100990   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9101095   [ohm] Chronology - gap between latest member end & parent end; autofix by recomputing parent dates from member envelope   Latest member n/9101092 (in chronology relation r/9101095) ends at 1900 but the chronology's end_date is 2000, leaving a 99 year(s) gap at the end of the chronology.
 W   r/9101095   [ohm] Chronology - member date range outside parent chronology range; autofix by recomputing parent dates from member envelope   Member n/9101090 outside parent range [1800..2000]: start_date=1700 before parent start 1800.
 W   r/9101095   [ohm] Chronology - member date range outside parent chronology range; autofix by recomputing parent dates from member envelope   Member n/9101091 outside parent range [1800..2000]: start_date=1720 before parent start 1800.
+W   r/9101095   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9101220   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/9101220   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9101220   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   r/9101250   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/9101250   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9101250   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   r/9101280   [ohm] Boundary geometry - members not in topological order; autofix by sorting   Closed boundary ring(s) for role(s) outer are not in topological order. Sort the way members so consecutive members share an endpoint?
 W   r/9101280   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/9101280   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9101280   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   r/9101281   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   r/9101281   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9101281   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   w/114353260   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=1906-05/ is not plain ISO. Set start_date=1909-05 (start_date:edtf=/1909-05 unchanged)?
 W   w/114490699   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=1906-05/ is not plain ISO. Set start_date=1909-05 (start_date:edtf=/1909-05 unchanged)?
 W   w/198163917   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/198164162   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/198164162   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/198179710   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/198180584   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/198180584   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
@@ -1331,6 +1312,7 @@ W   w/198587970   [ohm] Missing tag - source on named feature; unfixable, please
 W   w/198660005   [ohm] Source mismatch - source contains multiple text strings separated by semicolons; unfixable, please review   source=GSImaps/ort;local knowledge: semicolons in text are ambiguous. If these are separate sources, split manually into source, source:1, source:2, ?; if the semicolons are punctuation in a single citation, leave alone.
 W   w/198670420   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/198675380   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/198675380   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/198675380   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   w/198698021   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/198698464   [ohm] Ambiguous date - trailing hyphen in date; unfixable, please review   end_date=2021-: could be a typo for 2021, an incomplete input, or an open-ended range 2021/. Manual review needed.
@@ -1342,8 +1324,10 @@ W   w/198735498   [ohm] Suspicious date - man-made object w/out start_date; unfi
 W   w/198740059   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/198789762   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   w/198789772   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/198789772   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/198789772   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   w/198789773   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/198789773   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/198789782   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/198789782   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   w/198789783   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
@@ -1429,6 +1413,7 @@ W   w/200160751   [ohm] Date mismatch - *_date is not plain ISO; autofix by deri
 W   w/200160751   [ohm] Suspicious date - start_date:edtf and end_date:edtf overlap; unfixable, please review   start_date:edtf=2019/2022 (2019?2022) and end_date:edtf=2019/2022 (2019?2022) overlap on 2019?2022. The starting period should be entirely before the ending period; review and tighten whichever bound is wrong.
 W   w/200262935   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/200262935   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
+W   w/200493671   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200493671   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fountain: confirm the entity has actually passed into history before applying this tag.
 W   w/200504957   [ohm] Suspicious feature - 1 feature that should be 2; autofix by collapsing to min/max bounds   start_date=1901-08-01;1958-12-04 and end_date=1907-10-31;2015-02-13: looks like 2 features merged into one. The autofix collapses to start_date=1901-08-01 and end_date=2015-02-13 (min/max), preserves the originals in start_date:raw=1901-08-01;1958-12-04 and end_date:raw=1907-10-31;2015-02-13, and adds fixme=split into multiple features so the editor remembers the manual follow-up.
 W   w/200504958   [ohm] Suspicious feature - 1 feature that should be 2; autofix by collapsing to min/max bounds   start_date=1901-08-01;1959-12-03 and end_date=1907-10-31;2015-02-13: looks like 2 features merged into one. The autofix collapses to start_date=1901-08-01 and end_date=2015-02-13 (min/max), preserves the originals in start_date:raw=1901-08-01;1959-12-03 and end_date:raw=1907-10-31;2015-02-13, and adds fixme=split into multiple features so the editor remembers the manual follow-up.
@@ -1441,36 +1426,52 @@ W   w/200681734   [ohm] Suspicious tag - historic; unfixable, please review if o
 W   w/200681774   [ohm] Missing tag - name=*; unfixable, please review   Feature has name-family keys (old_name, etc.) but no plain 'name' key. Please add a canonical name.
 W   w/200914312   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=house: confirm the entity has actually passed into history before applying this tag.
 W   w/200943805   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943805   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943805   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943806   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943806   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943806   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943807   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943807   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943807   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943808   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943808   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943808   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943809   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943809   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943809   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943810   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943810   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943810   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943811   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943811   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943811   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943812   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943812   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943812   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943813   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943813   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943813   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943815   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943815   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943815   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943816   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943816   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943816   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943817   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943817   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943817   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943818   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943818   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943818   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943819   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943819   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943819   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943820   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943820   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943820   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200943821   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/200943821   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/200943821   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=fort: confirm the entity has actually passed into history before applying this tag.
 W   w/200958987   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=ruins: confirm the entity has actually passed into history before applying this tag.
 W   w/200962040   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=18XX is not plain ISO. Set start_date=1900 and clear redundant start_date:edtf (was 1900)?
@@ -1479,8 +1480,10 @@ W   w/201157164   [ohm] Date mismatch - *_date is not plain ISO; autofix by deri
 W   w/201157164   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   w/201157167   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=[..1897] is not plain ISO. Set start_date=1897 (start_date:edtf=[..1897] unchanged)?
 W   w/201157167   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/201216864   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/201216864   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=house: confirm the entity has actually passed into history before applying this tag.
 W   w/201216866   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=house: confirm the entity has actually passed into history before applying this tag.
+W   w/201216877   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/201216877   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=church: confirm the entity has actually passed into history before applying this tag.
 W   w/201216895   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=house: confirm the entity has actually passed into history before applying this tag.
 W   w/201216912   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=yes: confirm the entity has actually passed into history before applying this tag.
@@ -1494,6 +1497,7 @@ W   w/201231540   [ohm] Suspicious tag - historic; unfixable, please review if o
 W   w/201241850   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=/1300 is not plain ISO. Set start_date=1300 (start_date:edtf=/1300 unchanged)?
 W   w/201316381   [ohm] Missing tag - name=*; unfixable, please review   Feature has name-family keys (alt_name, etc.) but no plain 'name' key. Please add a canonical name.
 W   w/201327661   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
+W   w/201327661   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   w/201362983   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   w/201362987   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
 W   w/201498147   [ohm] Source mismatch - source contains multiple text strings separated by semicolons; unfixable, please review   source=Imagery SIGPAC 1997-2003; Local knowledge: semicolons in text are ambiguous. If these are separate sources, split manually into source, source:1, source:2, ?; if the semicolons are punctuation in a single citation, leave alone.
