@@ -184,7 +184,10 @@ public class DateTagTest extends Test {
     protected static final int CODE_EDTF_BASE_MISMATCH = 4210;
     protected static final int CODE_EDTF_MISSING_BASE = 4211;
     protected static final int CODE_SUSPICIOUS_YEAR_START = 4212;
-    protected static final int CODE_SUSPICIOUS_YEAR_END = 4213;
+    // 4213: retired in v0.9.3 — "Suspicious date - 12-31 end_date" (issue #34).
+    // Too many legitimate real-world Dec 31 end_date values (lease expiries,
+    // treaty signings, term ends, year-end closings) relative to the typo
+    // rate; the false-positive noise outweighed the signal.
     protected static final int CODE_SUSPICIOUS_REVERSED_BOUNDARY = 4214;
     protected static final int CODE_START_AFTER_END = 4215;
     protected static final int CODE_FUTURE_DATE = 4216;
@@ -732,20 +735,6 @@ public class DateTagTest extends Test {
                             + "real events (laws taking effect, fiscal year boundaries, "
                             + "etc.). If the exact day is unknown, manually trim to "
                             + "{0}={2}."),
-                            baseKey, value, yearStr)
-                .primitives(p)
-                .build());
-        } else if (isEnd && isDec31) {
-            // Possible false precision: end of year. Same reasoning as
-            // above — Dec 31 is a real date too often to autofix.
-            String yearStr = padAstronomicalYear(year);
-            errors.add(TestError.builder(this, Severity.WARNING, CODE_SUSPICIOUS_YEAR_END)
-                .message(tr("[ohm] Suspicious date - 12-31 end_date; unfixable, please review"),
-                         marktr("{0}={1}: Dec 31 is suspicious as an end_date — often "
-                            + "an artifact of false precision (someone typed YYYY-12-31 "
-                            + "when they meant YYYY) but also a legitimate end date for "
-                            + "many real events (treaties signed, terms ending, etc.). "
-                            + "If the exact day is unknown, manually trim to {0}={2}."),
                             baseKey, value, yearStr)
                 .primitives(p)
                 .build());

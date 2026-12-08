@@ -39776,4 +39776,15 @@
     <tag k='source' v='https://example.com/boundary-with-plain-label' />
     <tag k='start_date' v='1800' />
   </relation>
+  <node id='9101550' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Dec 31 end_date - issue 34 retired rule silent' />
+    <tag k='start_date' v='1980-01-15' />
+    <tag k='end_date' v='1980-12-31' />
+    <tag k='source' v='https://example.com/dec31-end' />
+  </node>
+  <node id='9101551' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Jan 1 start_date - rule 4212 still fires' />
+    <tag k='start_date' v='1980-01-01' />
+    <tag k='source' v='https://example.com/jan1-start' />
+  </node>
 </osm>

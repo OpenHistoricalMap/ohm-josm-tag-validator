@@ -204,19 +204,21 @@ Both 4-digit (`YYYY-MMDD`) and 3-digit (`YYYY-MDD`) suffixes get the same treatm
 | Code | Title |
 |------|-------|
 | 4212 | `[ohm] Suspicious date - 01-01 start_date; unfixable, please review` |
-| 4213 | `[ohm] Suspicious date - 12-31 end_date; unfixable, please review` |
+| 4213 | **retired v0.9.3** — was `[ohm] Suspicious date - 12-31 end_date` |
 | 4214 | `[ohm] Suspicious date - 12-31 start_date; unfixable, please review` |
 | 4214 | `[ohm] Suspicious date - 01-01 end_date; unfixable, please review` |
 
-**4212/4213 trigger:** `start_date=YYYY-01-01` or `end_date=YYYY-12-31` — at the year boundary that matches the role. Under OHM's conservative year-only convention, `start_date=YYYY` already starts at Jan 1 and `end_date=YYYY` already ends Dec 31, so the explicit form is often functionally redundant. But Jan 1 / Dec 31 are also legitimate real dates often enough (laws taking effect, treaties signed, terms ending, fiscal year boundaries) that the autofix can't safely run on its own.  
-**4212/4213 fix:** None. As of v0.4.0 these are unfixable; even an opt-in autofix proved too easy to apply by mistake when batch-fixing. If the exact day is unknown, manually trim to the bare year.  
-**4212/4213 description:** _{key}={value}: Jan 1 / Dec 31 is suspicious as start_date / end_date — often false precision but also a legitimate real date. If the exact day is unknown, manually trim to {key}={year}._
+**4213 retired (v0.9.3, issue #34):** the Dec 31 end_date warning fired too often on legitimate real-world dates — lease expiries, ordinance end dates, treaty signings, term ends, year-end closings. The signal (false precision) was swamped by false positives. Rule removed outright; code 4213 is permanently retired and not reused.
+
+**4212 trigger:** `start_date=YYYY-01-01` — at the year-boundary start. Under OHM's conservative year-only convention, `start_date=YYYY` already starts at Jan 1, so the explicit form is often functionally redundant. But Jan 1 is also a legitimate real date often enough (laws taking effect, fiscal year boundaries, etc.) that the autofix can't safely run on its own.  
+**4212 fix:** None. As of v0.4.0 unfixable; even an opt-in autofix proved too easy to apply by mistake when batch-fixing. If the exact day is unknown, manually trim to the bare year.  
+**4212 description:** _{key}={value}: Jan 1 is suspicious as a start_date — often false precision but also a legitimate real date. If the exact day is unknown, manually trim to {key}={year}._
 
 **4214 trigger:** `start_date=YYYY-12-31` or `end_date=YYYY-01-01` — at the *opposite* year boundary for the role. Could be a typo (next/previous year intended) or a legitimate event-day boundary (e.g. a treaty signed Dec 31). Ambiguous; manual review only.  
 **4214 fix:** None.  
 **4214 description:** _{key}={value}: end-of-year used as start_date / start-of-year used as end_date. If the exact day is unknown, manually change to {key}={year} (the year this date falls in) or {key}={shifted} (next/previous year, if a typo)._
 
-**4212/4213 example:**
+**4212 example:**
 
 | Input                     | Result                                                                                |
 |---------------------------|---------------------------------------------------------------------------------------|
