@@ -1198,6 +1198,7 @@ W   n/9101530   [ohm] Missing tag - wikidata; unfixable, please review   Wikidat
 W   n/9101530   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
 W   n/9101531   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
 W   n/9101532   [ohm] Suspicious tag - historic; unfixable, please review if object was historic at these times   historic=castle: confirm the entity has actually passed into history before applying this tag.
+W   n/9101540   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2692209   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2693810   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2693810   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
@@ -1213,7 +1214,6 @@ W   r/2747751   [ohm] Missing tag - source on named feature; unfixable, please r
 W   r/2747751   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2796293   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2796293   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
-W   r/2796293   [ohm] Suspicious member - role=label; unfixable, please review   OHM servers automatically generate label points; only use these when necessary. To verify, download all parent relations of this label object (File ? Download parent relations / ways). role=label members on this relation: n/2110642148.
 W   r/2849295   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/2849295   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/2849516   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
@@ -1276,6 +1276,9 @@ W   r/9101280   [ohm] Suspicious date - man-made object w/out start_date; unfixa
 W   r/9101281   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.
 W   r/9101281   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
 W   r/9101281   [ohm] Suspicious date - man-made object w/out start_date; unfixable, please review & add a reasonable start_date:edtf range & explain the reasons in start_date:source   
+W   r/9101542   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   r/9101543   [ohm] Missing tag - wikidata; unfixable, please review   Wikidata QIDs help link OHM data to other databases.
+W   r/9101543   [ohm] Suspicious member - role=label; unfixable, please review   OHM servers automatically generate label points; only use these when necessary. To verify, download all parent relations of this label object (File ? Download parent relations / ways). role=label members on this relation: n/9101541.
 W   w/114353260   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=1906-05/ is not plain ISO. Set start_date=1909-05 (start_date:edtf=/1909-05 unchanged)?
 W   w/114490699   [ohm] Date mismatch - *_date is not plain ISO; autofix by deriving from *_date:edtf   start_date=1906-05/ is not plain ISO. Set start_date=1909-05 (start_date:edtf=/1909-05 unchanged)?
 W   w/198163917   [ohm] Missing tag - source on named feature; unfixable, please review & add   other mappers are lost without it.

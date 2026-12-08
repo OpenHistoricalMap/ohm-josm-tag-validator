@@ -39748,4 +39748,32 @@
     <tag k='wikidata' v='Q12345' />
     <tag k='source' v='https://example.com/chron-aggregator' />
   </relation>
+  <node id='9101540' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Populated place label node for boundary - issue 33' />
+    <tag k='place' v='town' />
+    <tag k='population' v='5000' />
+    <tag k='start_date' v='1800' />
+    <tag k='source' v='https://example.com/place-label' />
+  </node>
+  <node id='9101541' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='Plain label node without place tag - still warns' />
+    <tag k='start_date' v='1800' />
+    <tag k='source' v='https://example.com/plain-label' />
+  </node>
+  <relation id='9101542' visible='true' version='1'>
+    <member type='node' ref='9101540' role='label' />
+    <tag k='type' v='boundary' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Boundary with populated-place label - issue 33 silent' />
+    <tag k='source' v='https://example.com/boundary-with-place-label' />
+    <tag k='start_date' v='1800' />
+  </relation>
+  <relation id='9101543' visible='true' version='1'>
+    <member type='node' ref='9101541' role='label' />
+    <tag k='type' v='boundary' />
+    <tag k='boundary' v='administrative' />
+    <tag k='name' v='Boundary with plain label - still warns' />
+    <tag k='source' v='https://example.com/boundary-with-plain-label' />
+    <tag k='start_date' v='1800' />
+  </relation>
 </osm>

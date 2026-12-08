@@ -169,6 +169,19 @@ public class TagConsistencyTest extends Test {
         "county", "state", "country", "region", "island", "archipelago",
         "continent");
 
+    /**
+     * Place values on which a {@code role=label} node is a legitimate
+     * boundary member: populated places where the label IS the authoritative
+     * named point for the boundary. Issue #33, v0.9.3+.
+     *
+     * <p>Narrower than {@link #PLACE_NOTABLE} on purpose — administrative
+     * tiers (county/state/country) typically have server-generated labels
+     * and shouldn't tolerate role=label members; only populated places get
+     * the exemption.
+     */
+    private static final Set<String> PLACE_LABEL_EXEMPT = Set.of(
+        "city", "town", "village", "hamlet", "suburb", "neighbourhood");
+
     private static final Set<String> TOURISM_NOTABLE = Set.of(
         "museum", "attraction", "monument", "artwork", "gallery");
 
@@ -338,6 +351,14 @@ public class TagConsistencyTest extends Test {
         for (RelationMember rm : r.getMembers()) {
             if ("label".equals(rm.getRole()) && rm.getMember() != null) {
                 OsmPrimitive m = rm.getMember();
+                // Issue #33: exempt label-role nodes that are populated
+                // places. For a boundary of a city/town/village/etc., the
+                // label point IS a legitimate feature (the place=* node)
+                // and shouldn't prompt the editor to remove it.
+                String place = m.get("place");
+                if (place != null && PLACE_LABEL_EXEMPT.contains(place)) {
+                    continue;
+                }
                 labels.add(m.getType().getAPIName().substring(0, 1) + "/" + m.getId());
             }
         }
