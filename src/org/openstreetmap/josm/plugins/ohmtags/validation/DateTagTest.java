@@ -2266,10 +2266,16 @@ public class DateTagTest extends Test {
                         .fix(() -> fix)
                         .build());
                 } else {
+                    // Case 1 unfixable: the derived bound is non-plain-ISO,
+                    // which in practice means an EDTF long year (Y-prefix
+                    // form, |year| > 9999). The :edtf value itself is valid
+                    // EDTF — the constraint is on *_date's plain-ISO
+                    // requirement, not on :edtf. Wording reflects that so
+                    // the editor isn't misled into thinking :edtf is bad.
                     errors.add(TestError.builder(this, Severity.WARNING, CODE_EDTF_MISSING_BASE)
                         .message(tr("[ohm] Date mismatch - *_date:edtf & no *_date tag; unfixable, please review"),
-                                 marktr("{0}:edtf={1} implies {0}={2}, which is not plain ISO. Manual review needed."),
-                                    baseKey, edtf, expectedBase)
+                                 marktr("{0}:edtf={1} is a long year (|year| > 9999). {0} accepts only 4-digit plain ISO years, so no base can be auto-derived. Manual review needed."),
+                                    baseKey, edtf)
                         .primitives(p)
                         .build());
                 }

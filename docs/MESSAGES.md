@@ -1089,8 +1089,8 @@ No base:
 **4211 fix:** Derives and sets `*_date` from `*_date:edtf`. If `*_date:edtf` would equal the derived `*_date` (i.e. it carries no info beyond the base — no range, no qualifier), `*_date:edtf` is also deleted so the base alone holds the value.  
 **4211 description (fixable):** _{key}:edtf={edtf} implies {key}={derived}._
 
-**4211 trigger (unfixable variant, v0.9.2+):** `*_date:edtf` is valid, no `*_date` base tag exists, BUT the derived base is NOT plain ISO (e.g. `:edtf=Y-10000` derives `Y-10000`, a Y-prefix long year). Writing a non-plain-ISO value into `*_date` would violate the OHM convention that base carries plain ISO. Fires unfixable; editor decides whether to keep `:edtf` alone or migrate to a different form.  
-**4211 description (unfixable):** _{key}:edtf={edtf} implies {key}={derived}, which is not plain ISO. Manual review needed._
+**4211 trigger (unfixable variant, v0.9.2+):** `*_date:edtf` is valid, no `*_date` base tag exists, BUT the derived base is NOT plain ISO. In practice this means an EDTF long year (`Y`-prefix form, `|year| > 9999`, e.g. `:edtf=Y-10000` or `:edtf=Y20251`). The `:edtf` value itself is valid EDTF — the constraint is on `*_date`'s plain-ISO requirement, not on `:edtf`. Fires unfixable; editor decides whether to leave `:edtf` alone or represent the date some other way.  
+**4211 description (unfixable):** _{key}:edtf={edtf} is a long year (|year| > 9999). {key} accepts only 4-digit plain ISO years, so no base can be auto-derived. Manual review needed._
 
 **Datetime on `:edtf` (v0.9.2+, issue #38):** Values with ISO datetime shape `YYYY-MM-DDThh:mm[:ss][Z]` on an `:edtf` sibling are valid EDTF as-is and are no longer canonicalized to date-only form (which previously moved the datetime to `:raw`). The datetime stays intact on `:edtf`; rule 4211 may still fire to derive the plain-ISO base (date-only) if `*_date` is absent. The `:raw` sibling is NOT written.
 
