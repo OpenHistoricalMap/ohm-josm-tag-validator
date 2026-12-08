@@ -21,6 +21,7 @@ import io.github.openhistoricalmap.edtf.types.EdtfInterval;
 import io.github.openhistoricalmap.edtf.types.EdtfList;
 import io.github.openhistoricalmap.edtf.types.EdtfSeason;
 import io.github.openhistoricalmap.edtf.types.EdtfSet;
+import io.github.openhistoricalmap.edtf.types.EdtfYear;
 import io.github.openhistoricalmap.edtf.types.Endpoint;
 import io.github.openhistoricalmap.edtf.types.ListMember;
 
@@ -1792,11 +1793,18 @@ public final class DateNormalizer {
 
     /**
      * Matches ISO 8601 calendar dates accepted by the OHM time-slider:
-     * {@code YYYY}, {@code YYYY-MM}, or {@code YYYY-MM-DD}, optionally negated
-     * (astronomical BCE notation).
+     * {@code YYYY}, {@code YYYY-MM}, or {@code YYYY-MM-DD}, optionally negated.
+     *
+     * <p><b>Asymmetric 5+ digit handling (v0.9.2+, issue #45):</b> negative
+     * years of 5 or more digits are accepted ({@code -10000}, paleolithic /
+     * astronomical BCE), but POSITIVE 5+ digit years are not — anything far
+     * enough in the future to need 5+ digits violates the "no more than X
+     * years into the future" rule by many orders of magnitude, and is almost
+     * always a typo (extra digit). Positive long-year EDTF forms live on
+     * {@code :edtf} via the Y-prefix notation.
      */
     private static final Pattern ISO_CALENDAR =
-        Pattern.compile("^-?\\d{4}(?:-\\d{2}(?:-\\d{2})?)?$");
+        Pattern.compile("^(?:-\\d{5,}|-?\\d{4})(?:-\\d{2}(?:-\\d{2})?)?$");
 
     /** Returns true if the value is a plain ISO 8601 calendar date. */
     public static boolean isIsoCalendarDate(String value) {
@@ -2092,9 +2100,26 @@ public final class DateNormalizer {
         if (t instanceof EdtfList list) {
             return setBound(list.members(), list.earlier(), list.later(), upper);
         }
-        // EdtfYear (Y-prefixed exponential / very-large years): use the
-        // canonical string. Out of OHM time-slider's normal range; pass
-        // through unchanged so the caller can decide.
+        if (t instanceof EdtfYear y) {
+            // EDTF Y-prefix long year. OHM convention (asymmetric, v0.9.2+
+            // per issue #45): negative 5+ digit years are allowed on the
+            // base tag (paleolithic / astronomical BCE). Positive 5+ digit
+            // years are NOT — anything far enough in the future to need
+            // 5+ digits is almost always a typo and violates the "no more
+            // than X years into the future" rule. For positive 5+, fall
+            // back to the Y-prefix string so the base-side rules handle.
+            try {
+                int v = y.year().intValueExact();
+                if (v > 9999) {
+                    return Optional.of(t.toEdtfString());
+                }
+                return Optional.of(padAstronomicalYear(v));
+            } catch (ArithmeticException e) {
+                // Year doesn't fit in int (astronomically large) — keep EDTF.
+                return Optional.of(t.toEdtfString());
+            }
+        }
+        // Unknown EdtfTemporal subtype — pass through unchanged.
         return Optional.of(t.toEdtfString());
     }
 

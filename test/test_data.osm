@@ -39707,4 +39707,14 @@
     <tag k='start_date' v='-1000 - -0500' />
     <tag k='source' v='https://example.com/bce-range' />
   </node>
+  <node id='9101520' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='bare negative 5-digit year on base - issue 45 silent' />
+    <tag k='start_date' v='-10000' />
+    <tag k='source' v='https://example.com/bare-neg-5digit' />
+  </node>
+  <node id='9101521' visible='true' version='1' lat='0.0' lon='0.0'>
+    <tag k='name' v='bare negative 6-digit year on base - issue 45 silent' />
+    <tag k='start_date' v='-123456' />
+    <tag k='source' v='https://example.com/bare-neg-6digit' />
+  </node>
 </osm>

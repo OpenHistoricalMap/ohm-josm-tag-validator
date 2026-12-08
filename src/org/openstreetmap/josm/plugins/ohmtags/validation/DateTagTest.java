@@ -970,6 +970,10 @@ public class DateTagTest extends Test {
         if (value == null) return false;
         if (!HAS_FIVE_PLUS_DIGIT_RUN.matcher(value).find()) return false;
         if (DateNormalizer.looksLikeValidEdtf(value)) return false;
+        // v0.9.2+: negative 5+ digit years (-10000, -10000-05-20) are
+        // valid base-key values per OHM's asymmetric long-year convention
+        // (issue #45). Exempt them before firing the 5+ digit warning.
+        if (DateNormalizer.isIsoCalendarDate(value)) return false;
         errors.add(TestError.builder(this, Severity.ERROR, CODE_FIVE_PLUS_DIGIT_NUMBER)
             .message(tr("[ohm] Invalid date - 5+ digit number; unfixable, please review"),
                      marktr("{0}={1} contains a run of 5 or more digits and is not valid EDTF. Review and correct manually."),
@@ -2852,6 +2856,23 @@ public class DateTagTest extends Test {
             // a qualifier position ("~-0180" \u2192 "-0180~"); in those cases
             // we fall through to 2b and preserve the original in :raw.
             if (DateNormalizer.looksLikeValidEdtf(base) && derivedEdtf.equals(base)) {
+                // If the derived base is non-plain-ISO (e.g. a positive
+                // Y-prefix long year like Y20251), the auto-fix would be a
+                // no-op (same base, no :edtf to add). Per OHM's asymmetric
+                // long-year convention (issue #45, v0.9.2+): positive 5+
+                // digit years are not valid on base at all, so no mechanical
+                // fix is possible. Fire unfixable with a plain-ISO constraint
+                // message instead of a misleading "fixable" title.
+                if (derivedBase == null
+                        || !DateNormalizer.isIsoCalendarDate(derivedBase)) {
+                    errors.add(TestError.builder(this, Severity.ERROR, CODE_NEEDS_NORMALIZATION)
+                        .message(tr("[ohm] Invalid date - *_date is a long year outside the plain-ISO range; unfixable, please review"),
+                                 marktr("{0}={1} is a long year (|year| > 9999). {0} accepts only 4-digit plain ISO years; move to {0}:edtf or correct."),
+                                    baseKey, base)
+                        .primitives(p)
+                        .build());
+                    return;
+                }
                 Command fix = buildBaseAndEdtfFix(p, baseKey, derivedBase, derivedEdtf);
                 errors.add(TestError.builder(this, Severity.ERROR, CODE_NEEDS_NORMALIZATION)
                     .message(tr("[ohm] Invalid date - *_date contains a readable EDTF date; fixable, please review"),
