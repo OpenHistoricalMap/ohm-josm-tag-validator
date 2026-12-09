@@ -36,6 +36,7 @@ import org.openstreetmap.josm.data.validation.Severity;
 import org.openstreetmap.josm.data.validation.Test;
 import org.openstreetmap.josm.data.validation.TestError;
 import org.openstreetmap.josm.gui.progress.ProgressMonitor;
+import org.openstreetmap.josm.plugins.ohmtags.OhmServerGate;
 import org.openstreetmap.josm.tools.Geometry;
 import org.openstreetmap.josm.tools.Geometry.PolygonIntersection;
 
@@ -74,33 +75,40 @@ public class BoundaryTest extends Test {
      */
     private final List<PolygonCandidate> polygonCandidates = new ArrayList<>();
 
+    /** Cached server-URL gate (issue #36, v0.10.0+). See {@link OhmServerGate}. */
+    private boolean gateClosed;
+
     @Override
     public void startTest(ProgressMonitor pm) {
         super.startTest(pm);
         polygonCandidates.clear();
+        gateClosed = !OhmServerGate.isOhmServer();
     }
 
     @Override
     public void endTest() {
-        runPolygonOverlapPairwiseCheck();
+        if (!gateClosed) runPolygonOverlapPairwiseCheck();
         polygonCandidates.clear();
         super.endTest();
     }
 
     @Override
     public void visit(Node n) {
+        if (gateClosed) return;
         checkBoundaryNodeForNonAllowedTags(n);
         checkBoundaryNodeJoinedToNonBoundary(n);
     }
 
     @Override
     public void visit(Way w) {
+        if (gateClosed) return;
         checkBoundaryMemberWaterway(w);
         collectPolygonCandidate(w);
     }
 
     @Override
     public void visit(Relation r) {
+        if (gateClosed) return;
         checkBoundaryRelationSorted(r);
         collectPolygonCandidate(r);
     }

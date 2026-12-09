@@ -322,19 +322,31 @@ public class TagConsistencyTest extends Test {
               tr("Checks for missing or inconsistent name, wikidata, and source tags."));
     }
 
+    /** Cached server-URL gate (issue #36, v0.10.0+). */
+    private boolean gateClosed;
+
+    @Override
+    public void startTest(org.openstreetmap.josm.gui.progress.ProgressMonitor pm) {
+        super.startTest(pm);
+        gateClosed = !org.openstreetmap.josm.plugins.ohmtags.OhmServerGate.isOhmServer();
+    }
+
     @Override
     public void visit(org.openstreetmap.josm.data.osm.Node n) {
+        if (gateClosed) return;
         checkPrimitive(n);
         checkNodeTagsRedundantWithParentWay(n);
     }
 
     @Override
     public void visit(org.openstreetmap.josm.data.osm.Way w) {
+        if (gateClosed) return;
         checkPrimitive(w);
     }
 
     @Override
     public void visit(org.openstreetmap.josm.data.osm.Relation r) {
+        if (gateClosed) return;
         checkPrimitive(r);
         checkLabelMembers(r);
     }

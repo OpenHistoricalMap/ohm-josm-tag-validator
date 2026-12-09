@@ -66,6 +66,12 @@ public class RunTests {
         I18n.set("en");
         ProjectionRegistry.setProjection(Projections.getProjectionByCode("EPSG:4326"));
 
+        // Issue #36 (v0.10.0+): tests short-circuit when the OSM API server
+        // isn't an OHM deployment. Set the pref to an OHM URL here so the
+        // regression harness exercises all rules. Behavior for non-OHM
+        // servers is runtime-only and must be smoke-tested in JOSM.
+        Config.getPref().put("osm-server.url", "https://api.openhistoricalmap.org/api");
+
         String[] osmFiles = args.length > 0 ? args : new String[] {
             "test/test_data.osm",
             "test/crasher_braces.osm"

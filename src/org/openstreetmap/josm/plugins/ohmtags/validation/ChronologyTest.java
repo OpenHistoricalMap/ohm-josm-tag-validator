@@ -25,6 +25,8 @@ import org.openstreetmap.josm.data.osm.Way;
 import org.openstreetmap.josm.data.validation.Severity;
 import org.openstreetmap.josm.data.validation.Test;
 import org.openstreetmap.josm.data.validation.TestError;
+import org.openstreetmap.josm.gui.progress.ProgressMonitor;
+import org.openstreetmap.josm.plugins.ohmtags.OhmServerGate;
 import org.openstreetmap.josm.plugins.ohmtags.validation.DateTagTest.DatePrecision;
 import org.openstreetmap.josm.plugins.ohmtags.validation.DateTagTest.ParsedDate;
 
@@ -67,8 +69,18 @@ public class ChronologyTest extends Test {
                  + "(member dates within parent range, no overlaps/gaps, no duplicates)."));
     }
 
+    /** Cached server-URL gate (issue #36, v0.10.0+). See {@link OhmServerGate}. */
+    private boolean gateClosed;
+
+    @Override
+    public void startTest(ProgressMonitor pm) {
+        super.startTest(pm);
+        gateClosed = !OhmServerGate.isOhmServer();
+    }
+
     @Override
     public void visit(Relation r) {
+        if (gateClosed) return;
         if ("chronology".equals(r.get("type"))) {
             checkChronologyConsistency(r);
         }

@@ -1,5 +1,13 @@
 # OHM Tags Validator — Message Reference
 
+## Server-URL gate (v0.10.0+, issue #36)
+
+**All OHM validator rules are silent when the configured OSM API server URL is not an OpenHistoricalMap deployment.** The gate reads the `osm-server.url` preference directly and matches any URL whose host contains `openhistoricalmap.org` (production, staging, overpass variants). On vanilla OSM servers (`api.openstreetmap.org`), the OHM plugin produces no findings — it's effectively disabled. This is a hard gate, not a user preference.
+
+Implementation: `OhmServerGate.isOhmServer()`. Each OHM test class caches the gate state in `startTest(ProgressMonitor)` and short-circuits its `visit(...)` methods when closed. The regression harness (`test/RunTests.java`) explicitly sets the pref to an OHM URL so the headless suite exercises all rules — server-URL behavior is runtime-only and must be smoke-tested in a real JOSM instance.
+
+## Severity
+
 Most messages use `WARNING` severity. The following codes are `ERROR`
 severity (malformed or structurally-invalid data that consumers cannot
 interpret, plus the missing-`wikidata` rule):

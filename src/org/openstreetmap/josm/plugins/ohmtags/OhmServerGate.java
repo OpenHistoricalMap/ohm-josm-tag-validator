@@ -1,0 +1,76 @@
+// License: GPL v2 or later. For details, see LICENSE file.
+package org.openstreetmap.josm.plugins.ohmtags;
+
+import org.openstreetmap.josm.spi.preferences.Config;
+import org.openstreetmap.josm.tools.Logging;
+
+/**
+ * Runtime gate: should the OHM validator rules fire for the currently
+ * configured OSM API server?
+ *
+ * <p>The plugin's rules check OHM-specific tagging conventions (EDTF date
+ * formats, chronology relations, start_date/end_date boundary semantics)
+ * that don't apply to vanilla OpenStreetMap features. When an editor
+ * connects JOSM to {@code api.openstreetmap.org} to do regular OSM work,
+ * the OHM warnings become pure noise.
+ *
+ * <p>This gate reads the current OSM API server URL and returns true only
+ * when the host matches an OpenHistoricalMap deployment (including
+ * production, staging, and overpass variants). Each OHM test class caches
+ * the result in {@code startTest} and short-circuits its {@code visit}
+ * methods when the gate is closed.
+ *
+ * <p>Design: the gate is <b>hard</b> — there's no user preference to
+ * override it. On an OHM server, all rules run; on anything else, all
+ * rules are silent. Issue #36, v0.10.0+.
+ *
+ * <p><b>Fail-open:</b> if reading the server URL throws for any reason,
+ * the gate returns true (rules run). An unexpected JOSM-internals failure
+ * shouldn't silently disable the plugin on users who are genuinely on OHM.
+ *
+ * <p><b>Regression harness:</b> {@code test/RunTests.java} explicitly sets
+ * {@code osm-server.url} to an OHM URL before running so the headless
+ * harness continues exercising all rules. The gate is runtime-only;
+ * server-URL behavior must be smoke-tested in a real JOSM instance.
+ */
+public final class OhmServerGate {
+
+    private OhmServerGate() {}
+
+    /**
+     * Case-insensitive substring check: matches any URL whose host contains
+     * "openhistoricalmap.org", covering {@code api.openhistoricalmap.org},
+     * {@code www.openhistoricalmap.org}, {@code staging.openhistoricalmap.org},
+     * {@code overpass-api.openhistoricalmap.org}, and future subdomains.
+     */
+    private static final String OHM_HOST_MARKER = "openhistoricalmap.org";
+
+    /**
+     * Returns true if the currently configured OSM API server URL is an
+     * OHM deployment and OHM-specific validator rules should fire.
+     *
+     * <p>Reads the {@code osm-server.url} preference directly rather than
+     * going through {@link org.openstreetmap.josm.io.OsmApi#getOsmApi()} —
+     * the latter depends on {@code Config.getUrls()} being initialised,
+     * which isn't guaranteed in the headless regression harness. The pref
+     * itself is the ground truth for what server JOSM's talking to; OsmApi
+     * just reads it.
+     *
+     * <p>When the pref is unset (empty / null / default-fallback not
+     * configured), returns true so new users with a fresh JOSM install
+     * default to seeing validation. The OHM onboarding flow sets the URL
+     * explicitly anyway.
+     *
+     * <p>Fail-open: any exception while reading the pref returns true.
+     */
+    public static boolean isOhmServer() {
+        try {
+            String serverUrl = Config.getPref().get("osm-server.url", "");
+            if (serverUrl == null || serverUrl.isEmpty()) return true;
+            return serverUrl.toLowerCase().contains(OHM_HOST_MARKER);
+        } catch (RuntimeException e) {
+            Logging.trace(e);
+            return true;
+        }
+    }
+}
