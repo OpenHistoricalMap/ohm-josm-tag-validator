@@ -1,3 +1,11 @@
+# v0.10.0 — Server-URL hard-gate
+
+See [`docs/releases/v0.10.0.md`](docs/releases/v0.10.0.md) for the full body.
+
+- #36 — plugin is silent when `osm-server.url` isn't `*.openhistoricalmap.org`; `OhmServerGate` utility + `startTest` caching in all four validator tests
+- #24 — closed as won't-fix (plugin-side suppression of JOSM core's CrossingWays is infeasible without upstream exposing a hook)
+
+
 # v0.9.3 — False-positive suppression pass + release-notes restructure
 
 See [`docs/releases/v0.9.3.md`](docs/releases/v0.9.3.md) for the full body.
