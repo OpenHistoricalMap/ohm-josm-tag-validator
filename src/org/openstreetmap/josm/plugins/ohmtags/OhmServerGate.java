@@ -56,21 +56,26 @@ public final class OhmServerGate {
      * itself is the ground truth for what server JOSM's talking to; OsmApi
      * just reads it.
      *
-     * <p>When the pref is unset (empty / null / default-fallback not
-     * configured), returns true so new users with a fresh JOSM install
-     * default to seeing validation. The OHM onboarding flow sets the URL
-     * explicitly anyway.
+     * <p><b>Empty / unset pref → gate closed.</b> JOSM's "default" server
+     * selection in Preferences → Connection Settings REMOVES the explicit
+     * {@code osm-server.url} entry (it falls back on
+     * {@code Config.getUrls().getDefaultOsmApiUrl()}, which is vanilla
+     * OSM). So an unset pref means the user is on vanilla OSM, not OHM.
+     * Returning true here would silently enable OHM validation on OSM,
+     * which is exactly the noise #36 wanted to kill.
      *
-     * <p>Fail-open: any exception while reading the pref returns true.
+     * <p>Fail-closed on exception: if reading the pref throws, return
+     * false (rules silent). Preferable to failing open because an
+     * unexpected failure shouldn't dump noise onto a vanilla-OSM user.
      */
     public static boolean isOhmServer() {
         try {
             String serverUrl = Config.getPref().get("osm-server.url", "");
-            if (serverUrl == null || serverUrl.isEmpty()) return true;
+            if (serverUrl == null || serverUrl.isEmpty()) return false;
             return serverUrl.toLowerCase().contains(OHM_HOST_MARKER);
         } catch (RuntimeException e) {
             Logging.trace(e);
-            return true;
+            return false;
         }
     }
 }
