@@ -1,6 +1,9 @@
 // License: GPL v2 or later. For details, see LICENSE file.
 package org.openstreetmap.josm.plugins.ohmtags;
 
+import java.net.URI;
+import java.net.URISyntaxException;
+
 import org.openstreetmap.josm.spi.preferences.Config;
 import org.openstreetmap.josm.tools.Logging;
 
@@ -38,12 +41,16 @@ public final class OhmServerGate {
     private OhmServerGate() {}
 
     /**
-     * Case-insensitive substring check: matches any URL whose host contains
-     * "openhistoricalmap.org", covering {@code api.openhistoricalmap.org},
-     * {@code www.openhistoricalmap.org}, {@code staging.openhistoricalmap.org},
-     * {@code overpass-api.openhistoricalmap.org}, and future subdomains.
+     * Hostname suffix of OHM deployments. Matched via hostname parse
+     * (case-insensitive): a URL's host must equal this exactly or end
+     * with {@code "." + OHM_HOST_SUFFIX}. Covers production
+     * ({@code api.*}, {@code www.*}), staging ({@code staging.*},
+     * {@code www.staging.*}), and overpass ({@code overpass-api.*})
+     * variants without matching lookalike domains (e.g.
+     * {@code openhistoricalmap.org.evil.com}) or strings embedded in
+     * query parameters.
      */
-    private static final String OHM_HOST_MARKER = "openhistoricalmap.org";
+    private static final String OHM_HOST_SUFFIX = "openhistoricalmap.org";
 
     /**
      * Returns true if the currently configured OSM API server URL is an
@@ -72,7 +79,16 @@ public final class OhmServerGate {
         try {
             String serverUrl = Config.getPref().get("osm-server.url", "");
             if (serverUrl == null || serverUrl.isEmpty()) return false;
-            return serverUrl.toLowerCase().contains(OHM_HOST_MARKER);
+            String host;
+            try {
+                host = new URI(serverUrl).getHost();
+            } catch (URISyntaxException e) {
+                Logging.trace(e);
+                return false;
+            }
+            if (host == null) return false;
+            host = host.toLowerCase();
+            return host.equals(OHM_HOST_SUFFIX) || host.endsWith("." + OHM_HOST_SUFFIX);
         } catch (RuntimeException e) {
             Logging.trace(e);
             return false;
