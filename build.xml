@@ -123,6 +123,21 @@ to an existing josm-custom.jar.
                 <length string="${git.revision}" trim="yes" length="0" when="greater"/>
             </and>
         </condition>
+        <!-- Per-build identity: short commit SHA. Lets users distinguish
+             rebuilds at the same tag (where Plugin-Version alone is
+             ambiguous). Added v0.10.0 after the empty-pref gate bug
+             shipped under the same Plugin-Version as its fix. -->
+        <exec executable="git" outputproperty="git.sha" failifexecutionfails="false" errorproperty="">
+            <arg value="rev-parse"/>
+            <arg value="--short=10"/>
+            <arg value="HEAD"/>
+        </exec>
+        <condition property="plugin.build.sha" value="${git.sha}" else="unknown">
+            <and>
+                <isset property="git.sha"/>
+                <length string="${git.sha}" trim="yes" length="0" when="greater"/>
+            </and>
+        </condition>
         <!-- Bundle edtf-java into the plugin JAR so JOSM's plugin loader has
              it on the classpath at runtime. The library is small (~75 KB) and
              has no transitive dependencies, so shading is the simplest path
@@ -158,6 +173,7 @@ to an existing josm-custom.jar.
                 <attribute name="Plugin-Mainversion" value="${plugin.main.version}"/>
                 <attribute name="Plugin-Minimum-Java-Version" value="${plugin.minimum.java.version}"/>
                 <attribute name="Plugin-Version"     value="${plugin.revision}"/>
+                <attribute name="Plugin-Build-Sha"   value="${plugin.build.sha}"/>
                 <attribute name="Plugin-Canloadatruntime" value="${plugin.canloadatruntime}"/>
             </manifest>
         </jar>
